@@ -1,0 +1,3200 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<title>2026 年度关键词 &amp; 2027 启程海报生成器 · 免费高清朋友圈/小红书海报</title>
+<meta name="description" content="免费在线生成 2026 年度关键词与 2027 启程高清海报：报纸头版号外、电影胶片片尾、岁末日历撕页、2027 霓虹登机牌 4 套杂志级模板，支持 3:4 朋友圈小红书与 9:16 壁纸比例，可选本地加图零上传，一键长按保存。" />
+<meta name="keywords" content="2026年度关键词,2027跨年海报,年度总结海报生成器,朋友圈跨年配图,小红书年度总结,2027登机牌,电影胶片海报,日历撕页海报" />
+<meta property="og:title" content="我的 2026 年度关键词 &amp; 2027 启程海报 ✨" />
+<meta property="og:description" content="报纸头版 / 电影胶片 / 日历撕页 / 2027 登机牌，10 秒生成专属 2026 岁末高清海报" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23c42b23'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='28' font-weight='900' fill='%23fffdf8' font-family='serif'%3E27%3C/text%3E%3C/svg%3E" />
+<style>
+  :root {
+    --bg: #f4efe6;
+    --bg-deep: #eae2d4;
+    --paper: #fcfaf5;
+    --ink: #171411;
+    --ink-2: #4a433b;
+    --ink-3: #7d7468;
+    --accent: #c42b23;
+    --accent-dark: #9e1f19;
+    --accent-soft: rgba(196, 43, 35, 0.08);
+    --line: rgba(23, 20, 17, 0.13);
+    --line-strong: rgba(23, 20, 17, 0.28);
+    --shadow-lg: 0 24px 60px rgba(23, 20, 17, 0.16), 0 4px 14px rgba(23, 20, 17, 0.08);
+    --shadow-sm: 0 6px 20px rgba(23, 20, 17, 0.07);
+    --serif: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "Georgia", serif;
+    --sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+    --mono: "SF Mono", "Menlo", "Consolas", "Courier New", monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+  html, body {
+    min-height: 100%;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.5;
+  }
+
+  body {
+    background-image:
+      radial-gradient(circle at 12% 0%, rgba(196, 43, 35, 0.06) 0%, transparent 42%),
+      radial-gradient(circle at 90% 10%, rgba(180, 134, 62, 0.08) 0%, transparent 45%);
+  }
+
+  /* ========= Top Masthead Bar ========= */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: rgba(244, 239, 230, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    min-width: 0;
+  }
+  .brand-mark {
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .brand-mark span {
+    color: var(--accent);
+  }
+  .brand-issue {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--ink-3);
+    letter-spacing: 0.8px;
+    white-space: nowrap;
+  }
+  .topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+  .top-btn {
+    border: 1px solid var(--line-strong);
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 7px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+    white-space: nowrap;
+  }
+  .top-btn:hover { background: #fff; border-color: var(--ink); }
+  .top-btn:active { transform: scale(0.97); }
+  .top-btn-accent {
+    border-color: rgba(196, 43, 35, 0.35);
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+  }
+  .top-btn-accent:hover { background: rgba(196, 43, 35, 0.14); border-color: var(--accent); }
+
+  /* ========= Main Layout ========= */
+  .shell {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 20px 16px 48px;
+  }
+
+  .hero-intro {
+    margin-bottom: 18px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-bottom: 14px;
+    border-bottom: 2px solid var(--ink);
+  }
+  .hero-intro h1 {
+    font-family: var(--serif);
+    font-size: clamp(22px, 3.6vw, 32px);
+    font-weight: 900;
+    letter-spacing: 0.5px;
+    line-height: 1.25;
+  }
+  .hero-intro p {
+    font-size: 13px;
+    color: var(--ink-2);
+    margin-top: 4px;
+  }
+  .hero-meta {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--ink-3);
+    text-align: right;
+    letter-spacing: 0.6px;
+  }
+
+  .workspace {
+    display: grid;
+    grid-template-columns: minmax(320px, 468px) minmax(0, 1fr);
+    gap: 28px;
+    align-items: start;
+  }
+
+  /* ========= Left Stage: Live Canvas Preview ========= */
+  .stage-col {
+    position: sticky;
+    top: 72px;
+  }
+  .stage-frame {
+    background: var(--bg-deep);
+    border: 1px solid var(--line);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .canvas-wrap {
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+  }
+  #posterCanvas {
+    width: 100%;
+    height: auto;
+    display: block;
+    box-shadow: var(--shadow-lg);
+    background: #f5f0e6;
+    cursor: pointer;
+    transition: transform 0.18s ease;
+  }
+  #posterCanvas.is-tall {
+    max-width: 312px;
+  }
+  .stage-caption {
+    margin-top: 10px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--ink-3);
+  }
+
+  /* Primary Export CTA Row */
+  .cta-stack {
+    margin-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .btn-export {
+    width: 100%;
+    border: none;
+    background: var(--accent);
+    color: #fffdf9;
+    font-family: var(--sans);
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    padding: 14px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 10px 24px rgba(196, 43, 35, 0.28);
+    transition: transform 0.12s ease, background 0.15s ease;
+  }
+  .btn-export:hover { background: var(--accent-dark); }
+  .btn-export:active { transform: scale(0.985); }
+
+  .cta-subrow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .btn-secondary {
+    border: 1px solid var(--line-strong);
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 10px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+  .btn-secondary:hover { background: #fff; border-color: var(--ink); }
+
+  /* ========= Right Panel: Editor Controls ========= */
+  .editor-col {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .panel {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    padding: 18px 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .panel-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+  .panel-title {
+    font-family: var(--serif);
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: 0.4px;
+  }
+  .panel-hint {
+    font-size: 12px;
+    color: var(--ink-3);
+  }
+
+  /* Style Selector Grid */
+  .style-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .style-card {
+    border: 1.5px solid var(--line);
+    background: #fff;
+    padding: 11px 12px;
+    text-align: left;
+    cursor: pointer;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: border-color 0.15s ease, background 0.15s ease, transform 0.12s ease;
+  }
+  .style-card:hover { border-color: var(--ink-2); }
+  .style-card:active { transform: scale(0.985); }
+  .style-card.active {
+    border-color: var(--accent);
+    background: #fff8f7;
+    box-shadow: inset 0 0 0 1px var(--accent);
+  }
+  .style-swatch {
+    width: 34px;
+    height: 44px;
+    border-radius: 4px;
+    flex-shrink: 0;
+    border: 1px solid rgba(0, 0, 0, 0.16);
+    position: relative;
+    overflow: hidden;
+  }
+  .sw-newspaper {
+    background: #f5f0e6;
+    background-image: linear-gradient(#171411 0 3px, transparent 3px 6px, #c42b23 6px 10px, transparent 10px);
+    background-size: 100% 100%;
+  }
+  .sw-cinema {
+    background: linear-gradient(180deg, #121110 0%, #2a2119 52%, #121110 100%);
+    box-shadow: inset 0 -8px 0 #f2c97d;
+  }
+  .sw-calendar {
+    background: linear-gradient(180deg, #cc2922 0 11px, #fffdf8 11px 100%);
+  }
+  .sw-boarding {
+    background: linear-gradient(135deg, #0d1426 0%, #152544 65%, #1c3a54 100%);
+    box-shadow: inset 0 4px 0 #38f2d8, inset 0 -5px 0 #fcd34d;
+  }
+  .style-info { min-width: 0; display: flex; flex-direction: column; }
+  .style-name {
+    display: block;
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--ink);
+    line-height: 1.25;
+  }
+  .style-desc {
+    display: block;
+    font-size: 11px;
+    color: var(--ink-3);
+    margin-top: 3px;
+  }
+
+  /* Ratio Switcher */
+  .ratio-row {
+    margin-top: 12px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .ratio-btn {
+    border: 1px solid var(--line-strong);
+    background: #fff;
+    color: var(--ink-2);
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 9px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .ratio-btn.active {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: #fffdf8;
+  }
+
+  /* Form Controls */
+  .field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .field-row-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .field {
+    margin-bottom: 14px;
+  }
+  .field:last-child { margin-bottom: 0; }
+  .field label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--ink-2);
+    margin-bottom: 6px;
+  }
+  .field label span.count {
+    font-family: var(--mono);
+    font-weight: 500;
+    font-size: 11px;
+    color: var(--ink-3);
+  }
+  .field input[type="text"],
+  .field textarea {
+    width: 100%;
+    border: 1px solid var(--line-strong);
+    background: #fff;
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 14px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .field input[type="text"]:focus,
+  .field textarea:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(196, 43, 35, 0.1);
+  }
+  .field textarea {
+    resize: vertical;
+    min-height: 76px;
+    line-height: 1.55;
+  }
+
+  /* Quick Keyword Suggestions */
+  .kw-bar {
+    margin-top: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .kw-chip {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink-2);
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.12s ease;
+  }
+  .kw-chip:hover {
+    border-color: var(--accent);
+    color: var(--accent-dark);
+    background: #fff;
+  }
+
+  /* Local Photo Uploader */
+  .photo-box {
+    border: 1.5px dashed var(--line-strong);
+    background: var(--bg);
+    border-radius: 6px;
+    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .photo-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+  }
+  .photo-thumb {
+    width: 48px;
+    height: 48px;
+    border-radius: 4px;
+    background: #e5ddd0;
+    border: 1px solid var(--line);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+  .photo-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .photo-meta {
+    min-width: 0;
+  }
+  .photo-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .photo-sub {
+    font-size: 11px;
+    color: var(--ink-3);
+    margin-top: 2px;
+  }
+  .photo-btns {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+  .btn-mini {
+    border: 1px solid var(--line-strong);
+    background: #fff;
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 7px 11px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .btn-mini:hover { border-color: var(--ink); }
+  .btn-mini-danger {
+    color: var(--accent-dark);
+    border-color: rgba(196, 43, 35, 0.35);
+    display: none;
+  }
+  .btn-mini-danger.show { display: inline-block; }
+
+  /* ========= Bottom Cross-Links & Tip Strip ========= */
+  .footer-strip {
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line-strong);
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 16px;
+  }
+  .promo-box {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .promo-title {
+    font-family: var(--serif);
+    font-size: 15px;
+    font-weight: 900;
+    color: var(--ink);
+  }
+  .promo-desc {
+    font-size: 12px;
+    color: var(--ink-2);
+    line-height: 1.65;
+  }
+  .promo-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 2px;
+  }
+  .promo-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--ink);
+    border: 1px solid var(--line-strong);
+    background: #fff;
+    padding: 7px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: var(--sans);
+  }
+  .promo-link:hover { border-color: var(--ink); background: var(--bg); }
+  .promo-link-primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fffdf8;
+  }
+  .promo-link-primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #fffdf8; }
+
+  .site-foot {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 11px;
+    color: var(--ink-3);
+    font-family: var(--mono);
+  }
+
+  /* ========= Modals (Export + Tip) ========= */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    background: rgba(16, 14, 12, 0.76);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    overflow-y: auto;
+  }
+  .modal-backdrop.open { display: flex; }
+
+  .modal-card {
+    width: 100%;
+    max-width: 460px;
+    max-height: 92vh;
+    overflow-y: auto;
+    background: var(--paper);
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    padding: 20px;
+    position: relative;
+    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.45);
+  }
+  .modal-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .modal-title {
+    font-family: var(--serif);
+    font-size: 19px;
+    font-weight: 900;
+    padding-right: 36px;
+  }
+  .modal-sub {
+    margin-top: 4px;
+    font-size: 12px;
+    color: var(--ink-2);
+  }
+
+  /* Export Image Preview (WeChat Long-Press Enabled!) */
+  .export-img-stage {
+    margin-top: 14px;
+    background: var(--bg-deep);
+    padding: 12px;
+    border: 1px solid var(--line);
+    text-align: center;
+  }
+  .export-img-stage img {
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    box-shadow: var(--shadow-lg);
+    user-select: auto;
+    -webkit-user-select: auto;
+    -webkit-touch-callout: default;
+  }
+  .save-tip-banner {
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #fff8eb;
+    border: 1px solid rgba(180, 130, 40, 0.35);
+    color: #6b460a;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    border-radius: 6px;
+  }
+  .modal-actions {
+    margin-top: 12px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .modal-btn {
+    border: 1px solid var(--line-strong);
+    background: #fff;
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 800;
+    padding: 11px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .modal-btn-main {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: #fffdf8;
+  }
+  .modal-tip-cta {
+    margin-top: 10px;
+    width: 100%;
+    border: 1px solid rgba(196, 43, 35, 0.32);
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 800;
+    padding: 10px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  /* Tip Modal QR Box (WeChat Long-Press Enabled!) */
+  .qr-card {
+    margin-top: 14px;
+    padding: 16px;
+    background: #fff;
+    border: 1px solid var(--line);
+    text-align: center;
+  }
+  .qr-frame {
+    width: 210px;
+    height: 210px;
+    margin: 0 auto;
+    padding: 8px;
+    background: #fff;
+    border: 1px solid var(--line);
+  }
+  .qr-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    user-select: auto;
+    -webkit-user-select: auto;
+    -webkit-touch-callout: default;
+  }
+  .qr-hint {
+    margin-top: 10px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent-dark);
+  }
+  .qr-note {
+    margin-top: 4px;
+    font-size: 11px;
+    color: var(--ink-3);
+  }
+  .service-card {
+    margin-top: 14px;
+    padding: 14px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+  }
+  .service-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--ink);
+  }
+  .service-price {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--accent-dark);
+  }
+  .service-desc {
+    margin-top: 6px;
+    font-size: 12px;
+    color: var(--ink-2);
+    line-height: 1.6;
+  }
+  .service-links {
+    margin-top: 10px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Toast */
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: 28px;
+    transform: translate(-50%, 16px);
+    background: rgba(23, 20, 17, 0.94);
+    color: #fffdf8;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 10px 18px;
+    border-radius: 999px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    z-index: 120;
+    max-width: 90vw;
+    text-align: center;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+  }
+  .toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+
+  /* ========= Responsive Mobile First ========= */
+  @media (max-width: 900px) {
+    .workspace {
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+    .stage-col {
+      position: static;
+    }
+    .hero-meta { text-align: left; }
+    .footer-strip { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 520px) {
+    .topbar-inner { padding: 10px 12px; gap: 8px; }
+    .brand-mark { font-size: 15px; }
+    .brand-issue { display: none; }
+    .top-btn { padding: 6px 9px; font-size: 11px; }
+    .shell { padding: 14px 12px 40px; }
+    .stage-frame { padding: 12px; }
+    .panel { padding: 14px; }
+    .field-row { grid-template-columns: 1fr; }
+    .style-grid { gap: 8px; }
+    .style-card { padding: 9px 10px; gap: 8px; }
+    .style-swatch { width: 28px; height: 38px; }
+    .style-name { font-size: 13px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-mark">2026<span>→</span>2027 岁末海报工坊</div>
+      <div class="brand-issue">NO.2026.12.31 · ZERO UPLOAD</div>
+    </div>
+    <div class="topbar-actions">
+      <button type="button" class="top-btn" id="topRandomBtn">🎲 随机灵感</button>
+      <button type="button" class="top-btn top-btn-accent" id="topTipBtn">☕ 请喝奶茶</button>
+    </div>
+  </div>
+</header>
+
+<main class="shell">
+  <section class="hero-intro">
+    <div>
+      <h1>2026 年度关键词 &amp; 2027 启程海报</h1>
+      <p>4 套杂志级纯前端高清版式 · 微信/小红书打开即做 · 本地渲染零上传，一键长按保存发圈</p>
+    </div>
+    <div class="hero-meta">
+      1080×1440 (3:4) / 1080×1920 (9:16)<br />
+      OFFLINE CANVAS ENGINE · 100% FREE
+    </div>
+  </section>
+
+  <div class="workspace">
+    <!-- Left Column: Real-Time High-DPI Poster Preview -->
+    <section class="stage-col">
+      <div class="stage-frame">
+        <div class="canvas-wrap">
+          <canvas id="posterCanvas" width="1080" height="1440" title="点击生成高清保存图"></canvas>
+        </div>
+        <div class="stage-caption">
+          <span id="stageStyleLabel">报纸头版 · 2026号外</span>
+          <span id="stageSizeLabel">1080 × 1440 px · 3:4</span>
+        </div>
+      </div>
+
+      <div class="cta-stack">
+        <button type="button" class="btn-export" id="exportBtn">📸 一键生成高清海报（长按保存发朋友圈）</button>
+        <div class="cta-subrow">
+          <button type="button" class="btn-secondary" id="randomBtn">🎲 随机灵感</button>
+          <button type="button" class="btn-secondary" id="shareLinkBtn">🔗 复制同款模板链接</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Column: Style Switcher & Content Editor -->
+    <section class="editor-col">
+      <!-- Style & Ratio Panel -->
+      <div class="panel">
+        <div class="panel-head">
+          <div class="panel-title">1. 选择版式风格与画幅</div>
+          <div class="panel-hint">实时高清渲染</div>
+        </div>
+
+        <div class="style-grid" id="styleGrid">
+          <button type="button" class="style-card active" data-style="newspaper">
+            <span class="style-swatch sw-newspaper" aria-hidden="true"></span>
+            <span class="style-info">
+              <span class="style-name">报纸头版 · 2026号外</span>
+              <span class="style-desc">暖纸红印 · 年度特刊</span>
+            </span>
+          </button>
+
+          <button type="button" class="style-card" data-style="cinema">
+            <span class="style-swatch sw-cinema" aria-hidden="true"></span>
+            <span class="style-info">
+              <span class="style-name">电影胶片 · 岁末片尾</span>
+              <span class="style-desc">35mm颗粒 · 金字字幕</span>
+            </span>
+          </button>
+
+          <button type="button" class="style-card" data-style="calendar">
+            <span class="style-swatch sw-calendar" aria-hidden="true"></span>
+            <span class="style-info">
+              <span class="style-name">日历撕页 · 岁末一页</span>
+              <span class="style-desc">朱砂米字格 · 12.31</span>
+            </span>
+          </button>
+
+          <button type="button" class="style-card" data-style="boarding">
+            <span class="style-swatch sw-boarding" aria-hidden="true"></span>
+            <span class="style-info">
+              <span class="style-name">霓虹票根 · 2027登机牌</span>
+              <span class="style-desc">NY2027航班 · 矢量条码</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="ratio-row" id="ratioRow">
+          <button type="button" class="ratio-btn active" data-ratio="3:4">3:4 朋友圈 / 小红书（1080×1440）</button>
+          <button type="button" class="ratio-btn" data-ratio="9:16">9:16 手机壁纸 / 快拍（1080×1920）</button>
+        </div>
+      </div>
+
+      <!-- Content Inputs Panel -->
+      <div class="panel">
+        <div class="panel-head">
+          <div class="panel-title">2. 写下你的 2026 与 2027</div>
+          <div class="panel-hint">修改即时同步左侧海报</div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="inName">署名 / 昵称 <span class="count" id="cntName">2/12</span></label>
+            <input type="text" id="inName" maxlength="12" placeholder="例如：阿远" />
+          </div>
+          <div class="field">
+            <label for="inKeyword">2026 年度主关键词（1–4字） <span class="count" id="cntKeyword">2/6</span></label>
+            <input type="text" id="inKeyword" maxlength="6" placeholder="例如：破局 / 松弛 / 重启" />
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="kw-bar" id="kwChips" aria-label="快捷年度关键词">
+            <button type="button" class="kw-chip" data-kw="破局">破局</button>
+            <button type="button" class="kw-chip" data-kw="松弛">松弛</button>
+            <button type="button" class="kw-chip" data-kw="重启">重启</button>
+            <button type="button" class="kw-chip" data-kw="自洽">自洽</button>
+            <button type="button" class="kw-chip" data-kw="丰收">丰收</button>
+            <button type="button" class="kw-chip" data-kw="野蛮生长">野蛮生长</button>
+            <button type="button" class="kw-chip" data-kw="留白">留白</button>
+            <button type="button" class="kw-chip" data-kw="偏爱">偏爱</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>3 个 2026 年度标签词（各 2–6 字）</label>
+          <div class="field-row-3">
+            <input type="text" id="inTag1" maxlength="8" placeholder="独自旅行" />
+            <input type="text" id="inTag2" maxlength="8" placeholder="戒掉内耗" />
+            <input type="text" id="inTag3" maxlength="8" placeholder="存款新高" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="inQuote">2026 最难忘的一句话 / 高光时刻 <span class="count" id="cntQuote">0/72</span></label>
+          <textarea id="inQuote" maxlength="72" placeholder="写下 2026 年最触动自己的一瞬间或一句话…"></textarea>
+        </div>
+
+        <div class="field">
+          <label for="inWish">2027 最想实现的 1 个心愿 <span class="count" id="cntWish">0/56</span></label>
+          <input type="text" id="inWish" maxlength="56" placeholder="写下你对 2027 年最期待的一件事…" />
+        </div>
+
+        <div class="field">
+          <label>可选：加一张 2026 记忆照片（纯本地裁剪绘制，绝不上传服务器）</label>
+          <div class="photo-box">
+            <div class="photo-left">
+              <div class="photo-thumb" id="photoThumb">🖼️</div>
+              <div class="photo-meta">
+                <div class="photo-title" id="photoStatus">未选照片（默认呈现精美原创版画/插画）</div>
+                <div class="photo-sub">支持 JPG / PNG / WebP · 自动居中裁切适配 4 套版式</div>
+              </div>
+            </div>
+            <div class="photo-btns">
+              <input type="file" id="inPhoto" accept="image/*" style="display:none;" />
+              <button type="button" class="btn-mini" id="pickPhotoBtn">选择照片</button>
+              <button type="button" class="btn-mini btn-mini-danger" id="clearPhotoBtn">移除</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Bottom Viral Cross-Links & Dual Monetization -->
+  <section class="footer-strip">
+    <div class="promo-box">
+      <div>
+        <div class="promo-title">☕ 好玩？请作者喝杯 2027 热奶茶</div>
+        <div class="promo-desc">本工具永久免费、无弹窗广告、零隐私上传。如果这张 2026 岁末海报帮你在朋友圈/小红书收获了满满点赞，欢迎随心赞赏支持作者继续做出更多好用小工具。</div>
+      </div>
+      <div class="promo-actions">
+        <button type="button" class="promo-link promo-link-primary" id="footerTipBtn">☕ 好玩请作者喝杯2027热奶茶</button>
+        <a class="promo-link" href="https://dandelion-promise520.github.io/2027-new-year-fireworks/" target="_blank" rel="noopener">🎆 跨年名字烟花网页 ↗</a>
+      </div>
+    </div>
+
+    <div class="promo-box">
+      <div>
+        <div class="promo-title">📝 年底还在赶年终总结 / 述职报告 / PPT？</div>
+        <div class="promo-desc">提供职场年终总结、述职报告撰写润色与配图 PPT 一站式打磨，按需沟通当天出稿，帮你省下整晚熬夜写材料的时间。</div>
+      </div>
+      <div class="promo-actions">
+        <a class="promo-link" href="https://www.goofish.com/item?id=1111979001121" target="_blank" rel="noopener">直达闲鱼 · 年终总结述职润色 ↗</a>
+        <button type="button" class="promo-link" id="copyReportTitleBtn">📋 复制闲鱼商品名</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-foot">
+    2026 ANNUAL WRAP CARD · PURE HTML5 CANVAS · MADE FOR 2026.12.31 → 2027.01.01
+  </footer>
+</main>
+
+<!-- High-DPI Export Modal (Long-press friendly for WeChat iOS/Android + Desktop Download) -->
+<div class="modal-backdrop" id="exportModal" role="dialog" aria-modal="true" aria-labelledby="exportModalTitle">
+  <div class="modal-card">
+    <button type="button" class="modal-close" data-close="exportModal" aria-label="关闭">×</button>
+    <div class="modal-title" id="exportModalTitle">高清海报已生成 ✨</div>
+    <div class="modal-sub" id="exportModalSub">1080 × 1440 px 无损 PNG · 发朋友圈 / 小红书刚刚好</div>
+
+    <div class="export-img-stage">
+      <img id="exportImg" alt="2026年度关键词与2027启程高清海报" />
+    </div>
+
+    <div class="save-tip-banner">📱 微信 / 手机浏览器：直接长按上方海报 → 保存到手机相册</div>
+
+    <div class="modal-actions">
+      <button type="button" class="modal-btn modal-btn-main" id="downloadPngBtn">⬇️ 一键下载 PNG</button>
+      <button type="button" class="modal-btn" id="modalCopyLinkBtn">🔗 复制模板链接</button>
+    </div>
+
+    <button type="button" class="modal-tip-cta" id="exportToTipBtn">☕ 好玩请作者喝杯2027热奶茶</button>
+  </div>
+</div>
+
+<!-- Tip & Service Modal -->
+<div class="modal-backdrop" id="tipModal" role="dialog" aria-modal="true" aria-labelledby="tipModalTitle">
+  <div class="modal-card">
+    <button type="button" class="modal-close" data-close="tipModal" aria-label="关闭">×</button>
+    <div class="modal-title" id="tipModalTitle">☕ 请作者喝杯 2027 热奶茶</div>
+    <div class="modal-sub">所有海报免费无水印导出 · 祝你 2027 万事顺遂、所愿皆成</div>
+
+    <div class="qr-card">
+      <div class="qr-frame">
+        <img id="rewardQrImg" src="./reward-qr.jpg" alt="微信赞赏码" />
+      </div>
+      <div class="qr-hint">👆 微信内长按上方二维码识别赞赏 · 手机也可截图扫码</div>
+      <div class="qr-note">随心支持 ¥1.88 / ¥3.99 / ¥6.66 · 感谢每一份鼓励</div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-head">
+        <span>📝 年终总结 / 述职报告撰写润色（可配 PPT）</span>
+        <span class="service-price">¥9.9 起</span>
+      </div>
+      <div class="service-desc">框架提纲、文字润色、完整述职稿或配 10 页汇报 PPT，当天出稿，闲鱼平台担保交易。</div>
+      <div class="service-links">
+        <a class="promo-link promo-link-primary" href="https://www.goofish.com/item?id=1111979001121" target="_blank" rel="noopener">直达闲鱼查看 ↗</a>
+        <button type="button" class="promo-link" id="tipCopyReportBtn">📋 复制商品名</button>
+        <a class="promo-link" href="https://dandelion-promise520.github.io/2027-new-year-fireworks/" target="_blank" rel="noopener">🎆 2027 名字烟花 ↗</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  "use strict";
+
+  const XIANYU_REPORT_TITLE = "年终总结述职报告撰写润色 工作汇报 当天出稿可配PPT";
+
+  const SERIF = '"Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif';
+  const SANS = '"PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", -apple-system, sans-serif';
+  const COND = '"DIN Condensed", "Avenir Next Condensed", "Helvetica Neue", "PingFang SC", sans-serif';
+  const MONO = '"SF Mono", "Menlo", "Consolas", "Courier New", monospace';
+
+  const STYLE_META = {
+    newspaper: { name: "报纸头版 · 2026号外", file: "2026-newspaper" },
+    cinema:    { name: "电影胶片 · 岁末片尾", file: "2026-cinema" },
+    calendar:  { name: "日历撕页 · 岁末一页", file: "2026-calendar" },
+    boarding:  { name: "霓虹票根 · 2027登机牌", file: "2027-boarding-pass" }
+  };
+
+  const PRESETS = [
+    {
+      name: "阿远",
+      keyword: "破局",
+      tags: ["独自看海", "戒掉内耗", "副业破冰"],
+      quote: "终于学会不再向外界寻找答案，一个人也把平凡日子过得热气腾腾。",
+      wish: "带爸妈看一次海，存款翻倍，继续做让自己眼睛发亮的事。"
+    },
+    {
+      name: "林晚",
+      keyword: "松弛",
+      tags: ["早睡早起", "告别焦虑", "学会拒绝"],
+      quote: "允许一切发生，允许自己偶尔慢下来，原来不紧绷的时候运气反而更好。",
+      wish: "保持规律运动，读完 24 本好书，去云南住半个月晒太阳。"
+    },
+    {
+      name: "陈野",
+      keyword: "自洽",
+      tags: ["坚持跑步", "专注当下", "好好吃饭"],
+      quote: "不再急着向任何人证明什么，把时间花在热爱的事上，心里特别踏实。",
+      wish: "跑完人生第一场半马，守住健康，拥有更多说走就走的底气。"
+    },
+    {
+      name: "周屿",
+      keyword: "重启",
+      tags: ["换城生活", "独立作品", "轻装上阵"],
+      quote: "删繁就简的一年，告别不合适的人和事，亲手按下了人生的重启键。",
+      wish: "做出一款被很多人喜欢的作品，收入自由，去北海道看一场雪。"
+    },
+    {
+      name: "小满",
+      keyword: "丰收",
+      tags: ["升职加薪", "攒下底气", "考证上岸"],
+      quote: "所有熬过的夜和偷偷攒下的努力，都在 2026 下半年悄悄开了花。",
+      wish: "存款再上一个台阶，换一台心仪的相机，带爱的人环岛自驾。"
+    },
+    {
+      name: "南枝",
+      keyword: "偏爱",
+      tags: ["双向奔赴", "一起做饭", "拍满相册"],
+      quote: "谢谢 2026 把你带到我身边，琐碎日常因为有人分享，全都发了光。",
+      wish: "继续牵手去五座没去过的城市，把平凡的三餐四季过成浪漫。"
+    },
+    {
+      name: "陆遥",
+      keyword: "野蛮生长",
+      tags: ["跨界学习", "突破社恐", "遇见同频"],
+      quote: "迈出舒适圈的那一步很慌，但回头看，每一个难关都长成了铠甲。",
+      wish: "深耕核心能力，结交更多有趣灵魂，成为比去年更笃定的大人。"
+    },
+    {
+      name: "沈清",
+      keyword: "留白",
+      tags: ["断舍离", "享受独处", "慢慢生活"],
+      quote: "学会给生活留白之后，才听清自己真正想要什么，慢一点也没关系。",
+      wish: "家人平安顺遂，情绪稳定健康，拥有更多睡到自然醒的周末。"
+    }
+  ];
+
+  /* ========= Base64URL State Codec (#s=...) ========= */
+  function encodeState(st) {
+    const payload = {
+      st: st.style,
+      rt: st.ratio,
+      n: st.name,
+      k: st.keyword,
+      t: st.tags,
+      q: st.quote,
+      w: st.wish
+    };
+    const bytes = new TextEncoder().encode(JSON.stringify(payload));
+    let bin = "";
+    for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  }
+
+  function decodeState(hashStr) {
+    const m = /(?:^#|[#&])s=([A-Za-z0-9_-]+)/.exec(hashStr || "");
+    if (!m) return { state: null, invalid: false };
+    try {
+      let b64 = m[1].replace(/-/g, "+").replace(/_/g, "/");
+      while (b64.length % 4) b64 += "=";
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      const d = JSON.parse(new TextDecoder().decode(bytes));
+      if (!d || typeof d !== "object") return { state: null, invalid: true };
+      const validStyles = new Set(["newspaper", "cinema", "calendar", "boarding"]);
+      const validRatios = new Set(["3:4", "9:16"]);
+      const p0 = PRESETS[0];
+      const tags = Array.isArray(d.t) ? d.t.slice(0, 3).map((x, i) => String(x || p0.tags[i]).slice(0, 8)) : [...p0.tags];
+      while (tags.length < 3) tags.push(p0.tags[tags.length]);
+      return {
+        invalid: false,
+        state: {
+          style: validStyles.has(d.st) ? d.st : "newspaper",
+          ratio: validRatios.has(d.rt) ? d.rt : "3:4",
+          name: String(d.n || p0.name).slice(0, 12),
+          keyword: String(d.k || p0.keyword).slice(0, 6),
+          tags,
+          quote: String(d.q || p0.quote).slice(0, 72),
+          wish: String(d.w || p0.wish).slice(0, 56)
+        }
+      };
+    } catch {
+      return { state: null, invalid: true };
+    }
+  }
+
+  /* ========= Deterministic PRNG & Textures ========= */
+  function hashStr32(str) {
+    let h = 2166136261 >>> 0;
+    for (let i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+  }
+
+  function makeRng(seedStr) {
+    let s = hashStr32(seedStr) || 1337;
+    return () => {
+      s = (Math.imul(s, 1664525) + 1013904223) >>> 0;
+      return s / 4294967296;
+    };
+  }
+
+  const grainCache = {};
+  function getGrainPattern(ctx, kind) {
+    if (grainCache[kind]) return grainCache[kind];
+    const tile = document.createElement("canvas");
+    tile.width = 160;
+    tile.height = 160;
+    const g = tile.getContext("2d");
+    const img = g.createImageData(160, 160);
+    const data = img.data;
+    const rng = makeRng("grain-" + kind);
+    for (let i = 0; i < data.length; i += 4) {
+      const n = rng();
+      if (kind === "newsprint") {
+        const dark = n > 0.52;
+        data[i] = dark ? 72 : 255;
+        data[i + 1] = dark ? 60 : 250;
+        data[i + 2] = dark ? 44 : 238;
+        data[i + 3] = Math.floor(rng() * 14);
+      } else if (kind === "film") {
+        const v = Math.floor(n * 255);
+        data[i] = v;
+        data[i + 1] = Math.max(0, v - 8);
+        data[i + 2] = Math.max(0, v - 18);
+        data[i + 3] = Math.floor(rng() * 18);
+      } else {
+        const dark = n > 0.5;
+        data[i] = dark ? 95 : 255;
+        data[i + 1] = dark ? 86 : 252;
+        data[i + 2] = dark ? 74 : 246;
+        data[i + 3] = Math.floor(rng() * 9);
+      }
+    }
+    g.putImageData(img, 0, 0);
+    grainCache[kind] = ctx.createPattern(tile, "repeat");
+    return grainCache[kind];
+  }
+
+  /* ========= Canvas Geometry & Typography Helpers ========= */
+  function roundRectPath(ctx, x, y, w, h, r) {
+    const rad = Math.min(r, w / 2, h / 2);
+    ctx.beginPath();
+    ctx.moveTo(x + rad, y);
+    ctx.arcTo(x + w, y, x + w, y + h, rad);
+    ctx.arcTo(x + w, y + h, x, y + h, rad);
+    ctx.arcTo(x, y + h, x, y, rad);
+    ctx.arcTo(x, y, x + w, y, rad);
+    ctx.closePath();
+  }
+
+  function drawCoverPhoto(ctx, img, x, y, w, h, radius) {
+    ctx.save();
+    if (radius > 0) {
+      roundRectPath(ctx, x, y, w, h, radius);
+      ctx.clip();
+    } else {
+      ctx.beginPath();
+      ctx.rect(x, y, w, h);
+      ctx.clip();
+    }
+    const iw = img.naturalWidth || img.width;
+    const ih = img.naturalHeight || img.height;
+    const scale = Math.max(w / iw, h / ih);
+    const dw = iw * scale;
+    const dh = ih * scale;
+    const dx = x + (w - dw) / 2;
+    const dy = y + (h - dh) / 2;
+    ctx.drawImage(img, dx, dy, dw, dh);
+    ctx.restore();
+  }
+
+  function fitFont(ctx, text, maxW, maxSize, minSize, builder) {
+    let sz = maxSize;
+    while (sz > minSize) {
+      ctx.font = builder(sz);
+      if (ctx.measureText(text).width <= maxW) break;
+      sz -= 2;
+    }
+    ctx.font = builder(sz);
+    return sz;
+  }
+
+  const NO_START = new Set([..."，。！？、；：）》】”’,.!?;:)"]);
+  function wrapCJK(ctx, rawText, maxW, maxLines) {
+    const paragraphs = String(rawText || "").replace(/\r/g, "").split("\n");
+    const lines = [];
+    for (const para of paragraphs) {
+      if (!para.trim()) continue;
+      let cur = "";
+      const chars = Array.from(para.trim());
+      for (let i = 0; i < chars.length; i++) {
+        const ch = chars[i];
+        const test = cur + ch;
+        if (ctx.measureText(test).width > maxW && cur.length > 0) {
+          if (NO_START.has(ch)) {
+            // Pull last non-punctuation char(s) onto next line so closing punctuation never orphans
+            const curArr = Array.from(cur);
+            if (curArr.length > 2) {
+              const carry = curArr.pop();
+              lines.push(curArr.join(""));
+              cur = carry + ch;
+            } else {
+              lines.push(test);
+              cur = "";
+            }
+          } else {
+            lines.push(cur);
+            cur = ch;
+          }
+          if (lines.length >= maxLines) break;
+        } else {
+          cur = test;
+        }
+      }
+      if (cur && lines.length < maxLines) lines.push(cur);
+      if (lines.length >= maxLines) break;
+    }
+    if (lines.length === maxLines) {
+      const joined = paragraphs.join("").replace(/\s+/g, "");
+      const used = lines.join("").replace(/\s+/g, "");
+      if (used.length < joined.length) {
+        let last = lines[maxLines - 1];
+        while (last.length > 1 && ctx.measureText(last + "…").width > maxW) {
+          last = last.slice(0, -1);
+        }
+        lines[maxLines - 1] = last + "…";
+      }
+    }
+    return lines;
+  }
+
+  function wrapCinemaSubtitle(ctx, rawText, maxW, maxLines) {
+    const clean = String(rawText || "").replace(/\s+/g, " ").trim();
+    if (!clean) return [];
+    if (ctx.measureText(clean).width <= maxW) return [clean];
+    const chars = Array.from(clean);
+    const totalW = ctx.measureText(clean).width;
+    // Prefer balanced 2-line split at natural Chinese pause punctuation near midpoint
+    if (totalW <= maxW * 1.88 && maxLines >= 2) {
+      const pauseSet = new Set([..."，。！？；、"]);
+      const mid = Math.floor(chars.length / 2);
+      let bestIdx = -1;
+      let bestDist = Infinity;
+      for (let i = 3; i < chars.length - 3; i++) {
+        if (pauseSet.has(chars[i])) {
+          const l1 = chars.slice(0, i + 1).join("");
+          const l2 = chars.slice(i + 1).join("");
+          if (ctx.measureText(l1).width <= maxW && ctx.measureText(l2).width <= maxW) {
+            const dist = Math.abs(i - mid);
+            if (dist < bestDist) { bestDist = dist; bestIdx = i; }
+          }
+        }
+      }
+      if (bestIdx !== -1) {
+        return [chars.slice(0, bestIdx + 1).join(""), chars.slice(bestIdx + 1).join("")];
+      }
+    }
+    return wrapCJK(ctx, clean, maxW, maxLines);
+  }
+
+  function drawSpacedText(ctx, text, cx, y, spacing) {
+    const chars = Array.from(text);
+    const widths = chars.map(c => ctx.measureText(c).width);
+    const total = widths.reduce((a, b) => a + b, 0) + Math.max(0, chars.length - 1) * spacing;
+    let x = cx - total / 2;
+    const prevAlign = ctx.textAlign;
+    ctx.textAlign = "left";
+    for (let i = 0; i < chars.length; i++) {
+      ctx.fillText(chars[i], x, y);
+      x += widths[i] + spacing;
+    }
+    ctx.textAlign = prevAlign;
+  }
+
+  function drawAirplane(ctx, cx, cy, size, color) {
+    ctx.save();
+    ctx.translate(cx, cy);
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.moveTo(size * 0.56, 0);
+    ctx.lineTo(size * 0.14, -size * 0.11);
+    ctx.lineTo(-size * 0.14, -size * 0.52);
+    ctx.lineTo(-size * 0.28, -size * 0.52);
+    ctx.lineTo(-size * 0.12, -size * 0.11);
+    ctx.lineTo(-size * 0.42, -size * 0.08);
+    ctx.lineTo(-size * 0.54, -size * 0.25);
+    ctx.lineTo(-size * 0.62, -size * 0.25);
+    ctx.lineTo(-size * 0.54, 0);
+    ctx.lineTo(-size * 0.62, size * 0.25);
+    ctx.lineTo(-size * 0.54, size * 0.25);
+    ctx.lineTo(-size * 0.42, size * 0.08);
+    ctx.lineTo(-size * 0.12, size * 0.11);
+    ctx.lineTo(-size * 0.28, size * 0.52);
+    ctx.lineTo(-size * 0.14, size * 0.52);
+    ctx.lineTo(size * 0.14, size * 0.11);
+    ctx.closePath();
+    ctx.fill();
+    ctx.restore();
+  }
+
+  /* =====================================================================
+   * STYLE 1: 报纸头版 · 2026号外 (Newspaper Front Page)
+   * ===================================================================== */
+  function renderNewspaper(ctx, W, H, data, photoImg) {
+    const extra = H - 1440;
+    const M = 58;
+    const CW = W - M * 2;
+    const PAPER = "#f5f0e6";
+    const INK = "#171412";
+    const INK2 = "#4c453c";
+    const RED = "#bf2c23";
+
+    // Newsprint base + grain + soft paper edge warmth
+    ctx.fillStyle = PAPER;
+    ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = getGrainPattern(ctx, "newsprint");
+    ctx.fillRect(0, 0, W, H);
+
+    const vig = ctx.createRadialGradient(W / 2, H / 2, W * 0.35, W / 2, H / 2, H * 0.72);
+    vig.addColorStop(0, "rgba(255,252,245,0)");
+    vig.addColorStop(1, "rgba(92,74,48,0.09)");
+    ctx.fillStyle = vig;
+    ctx.fillRect(0, 0, W, H);
+
+    // Subtle paper fold crease
+    const fold = ctx.createLinearGradient(W * 0.48, 0, W * 0.52, 0);
+    fold.addColorStop(0, "rgba(23,20,18,0)");
+    fold.addColorStop(0.5, "rgba(23,20,18,0.025)");
+    fold.addColorStop(1, "rgba(23,20,18,0)");
+    ctx.fillStyle = fold;
+    ctx.fillRect(W * 0.48, 0, W * 0.04, H);
+
+    // Top Meta Line
+    let y = 56 + extra * 0.05;
+    ctx.fillStyle = INK2;
+    ctx.font = `700 20px ${MONO}`;
+    ctx.textBaseline = "middle";
+    ctx.textAlign = "left";
+    ctx.fillText("NO.2026 · 岁末号外", M, y);
+    ctx.textAlign = "center";
+    ctx.font = `700 20px ${SANS}`;
+    ctx.fillText("★  2026.12.31  星期四 · 丙午冬月廿三  ★", W / 2, y);
+    ctx.textAlign = "right";
+    ctx.fillText("定价：一份好心情", W - M, y);
+
+    // Heavy Double Masthead Rule
+    y += 24;
+    ctx.fillStyle = INK;
+    ctx.fillRect(M, y, CW, 5);
+    ctx.fillRect(M, y + 9, CW, 1.5);
+
+    // Masthead Row with Left & Right Newspaper Ears
+    y += 26;
+    const earW = 158;
+    const earH = 92;
+    // Left Ear
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 1.6;
+    ctx.strokeRect(M, y, earW, earH);
+    ctx.fillStyle = RED;
+    ctx.font = `800 18px ${SANS}`;
+    ctx.textAlign = "center";
+    ctx.fillText("特约主编", M + earW / 2, y + 28);
+    ctx.fillStyle = INK;
+    fitFont(ctx, data.name, earW - 22, 30, 18, s => `900 ${s}px ${SERIF}`);
+    ctx.fillText(data.name, M + earW / 2, y + 65);
+
+    // Right Ear
+    ctx.strokeRect(W - M - earW, y, earW, earH);
+    ctx.fillStyle = RED;
+    ctx.font = `800 18px ${SANS}`;
+    ctx.fillText("年度典藏版", W - M - earW / 2, y + 28);
+    ctx.fillStyle = INK;
+    ctx.font = `900 28px ${MONO}`;
+    ctx.fillText("第365期", W - M - earW / 2, y + 65);
+
+    // Center Masthead Title
+    ctx.fillStyle = INK;
+    ctx.font = `900 84px ${SERIF}`;
+    ctx.textAlign = "center";
+    drawSpacedText(ctx, "2026 年度特刊", W / 2, y + 48, 6);
+
+    // Masthead Subtitle Strip
+    y += earH + 18;
+    ctx.fillStyle = INK;
+    ctx.fillRect(M, y, CW, 1.5);
+    ctx.fillRect(M, y + 38, CW, 2.5);
+    ctx.fillStyle = INK2;
+    ctx.font = `700 19px ${SANS}`;
+    ctx.textAlign = "center";
+    ctx.fillText("THE 2026 ANNUAL WRAP EXTRA   ·   致敬认真生活了一整年的自己   ·   2027 启程", W / 2, y + 20);
+
+    // Lead Story: Annual Keyword
+    y += 74 + extra * 0.04;
+    // Red Press Kicker Box
+    ctx.fillStyle = RED;
+    ctx.fillRect(M, y - 19, 274, 38);
+    ctx.fillStyle = PAPER;
+    ctx.font = `800 21px ${SANS}`;
+    ctx.textAlign = "center";
+    ctx.fillText("独家头条 · 2026年度关键词", M + 137, y + 1);
+
+    ctx.fillStyle = INK2;
+    ctx.font = `700 19px ${MONO}`;
+    ctx.textAlign = "right";
+    ctx.fillText(`EDITION BY ${data.name.toUpperCase()}`, W - M, y + 1);
+
+    // Giant Keyword Headline
+    y += 108 + extra * 0.03;
+    const kwDisplay = `「${data.keyword}」`;
+    ctx.fillStyle = INK;
+    ctx.textAlign = "center";
+    const kwSz = fitFont(ctx, kwDisplay, CW - 20, 152, 74, s => `900 ${s}px ${SERIF}`);
+    ctx.fillText(kwDisplay, W / 2, y);
+
+    // 3-Column Sub-Deck Tags Bar
+    y += Math.max(76, kwSz * 0.56) + 12;
+    const tagBarH = 68;
+    ctx.fillStyle = INK;
+    ctx.fillRect(M, y, CW, 1.5);
+    ctx.fillRect(M, y + tagBarH, CW, 2.5);
+    const colW = CW / 3;
+    for (let i = 0; i < 3; i++) {
+      const cx = M + colW * i + colW / 2;
+      if (i > 0) {
+        ctx.fillStyle = "rgba(23,20,18,0.28)";
+        ctx.fillRect(M + colW * i, y + 12, 1.5, tagBarH - 24);
+      }
+      const tagTxt = data.tags[i] || "";
+      ctx.fillStyle = RED;
+      ctx.font = `900 18px ${MONO}`;
+      ctx.textAlign = "center";
+      const numLabel = `0${i + 1}`;
+      ctx.font = `800 28px ${SERIF}`;
+      const tw = ctx.measureText(tagTxt).width;
+      const startX = cx - (tw + 40) / 2;
+      ctx.fillStyle = RED;
+      ctx.font = `900 19px ${MONO}`;
+      ctx.textAlign = "left";
+      ctx.fillText(numLabel, startX, y + tagBarH / 2 + 1);
+      ctx.fillStyle = INK;
+      fitFont(ctx, tagTxt, colW - 64, 28, 20, s => `800 ${s}px ${SERIF}`);
+      ctx.fillText(tagTxt, startX + 34, y + tagBarH / 2 + 1);
+    }
+
+    // Centerpiece Visual Frame (User Photo OR Woodcut Broadsheet Plate)
+    y += tagBarH + 26 + extra * 0.04;
+    const frameH = 342 + extra * 0.44;
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 2.5;
+    ctx.strokeRect(M, y, CW, frameH);
+    ctx.lineWidth = 1;
+    ctx.strokeRect(M + 8, y + 8, CW - 16, frameH - 16);
+
+    const ix = M + 12;
+    const iy = y + 12;
+    const iw = CW - 24;
+    const ih = frameH - 24;
+
+    if (photoImg) {
+      drawCoverPhoto(ctx, photoImg, ix, iy, iw, ih, 0);
+      // Warm editorial newsprint glaze
+      ctx.fillStyle = "rgba(245, 236, 218, 0.12)";
+      ctx.fillRect(ix, iy, iw, ih);
+      // Bottom caption ribbon
+      ctx.fillStyle = "rgba(23, 20, 18, 0.78)";
+      ctx.fillRect(ix, iy + ih - 42, iw, 42);
+      ctx.fillStyle = PAPER;
+      ctx.font = `700 19px ${SANS}`;
+      ctx.textAlign = "left";
+      ctx.fillText(`▲ 图：${data.name} 的 2026 年度珍藏影像`, ix + 18, iy + ih - 20);
+      ctx.textAlign = "right";
+      ctx.font = `600 17px ${MONO}`;
+      ctx.fillText("ARCHIVE 2026.12.31", ix + iw - 18, iy + ih - 20);
+    } else {
+      // Bespoke Editorial Woodcut / Lithograph Press Plate
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(ix, iy, iw, ih);
+      ctx.clip();
+
+      ctx.fillStyle = "#1b1815";
+      ctx.fillRect(ix, iy, iw, ih);
+
+      // Subtle rising vermilion sun & geometric press rays
+      const sunX = ix + iw * 0.5;
+      const sunY = iy + ih * 0.62;
+      ctx.save();
+      ctx.translate(sunX, sunY);
+      ctx.strokeStyle = "rgba(245, 240, 230, 0.12)";
+      ctx.lineWidth = 1.5;
+      for (let a = -180; a <= 0; a += 10) {
+        const rad = (a * Math.PI) / 180;
+        ctx.beginPath();
+        ctx.moveTo(Math.cos(rad) * 90, Math.sin(rad) * 90);
+        ctx.lineTo(Math.cos(rad) * 620, Math.sin(rad) * 620);
+        ctx.stroke();
+      }
+      ctx.restore();
+
+      // Vermilion rising disc
+      ctx.beginPath();
+      ctx.arc(sunX, sunY, Math.min(iw, ih) * 0.31, Math.PI, 0);
+      ctx.fillStyle = RED;
+      ctx.fill();
+
+      // Engraved woodcut horizon lines
+      const horizonY = sunY;
+      ctx.fillStyle = "#1b1815";
+      ctx.fillRect(ix, horizonY, iw, ih - (horizonY - iy));
+      for (let r = 0; r < 9; r++) {
+        const ly = horizonY + 8 + r * 14;
+        ctx.fillStyle = r % 2 === 0 ? "rgba(245,240,230,0.34)" : "rgba(191,44,35,0.45)";
+        ctx.fillRect(ix + 24, ly, iw - 48, r < 3 ? 2 : 1.2);
+      }
+
+      // Press plate header & giant engraved 2026 → 2027
+      ctx.fillStyle = "rgba(245, 240, 230, 0.72)";
+      ctx.font = `700 18px ${MONO}`;
+      ctx.textAlign = "center";
+      ctx.fillText("SPECIAL CHRONICLE  ·  365 DAYS COMPLETED", sunX, iy + 36);
+
+      ctx.fillStyle = PAPER;
+      ctx.font = `900 ${Math.round(Math.min(120, ih * 0.34))}px ${COND}`;
+      ctx.fillText("2026   →   2027", sunX, horizonY - 18);
+
+      // Bottom plate telemetry bar
+      ctx.fillStyle = PAPER;
+      ctx.font = `700 20px ${SANS}`;
+      ctx.fillText("年度状态：成长值 MAX   ·   内耗清零   ·   整装启程", sunX, iy + ih - 32);
+
+      ctx.restore();
+    }
+
+    // Caption under frame
+    y += frameH + 22;
+    ctx.fillStyle = INK2;
+    ctx.font = `600 18px ${SANS}`;
+    ctx.textAlign = "left";
+    ctx.fillText(photoImg ? "▲ 2026 头版特别供图 · 愿此刻的热烈被永远记住" : "▲ 2026 岁末号外头版版画 · 旧岁翻篇，新章已启", M, y);
+
+    // Two-Column Editorial Body
+    y += 26 + extra * 0.05;
+    const footerRuleY = H - 86;
+    const bodyH = footerRuleY - y - 20;
+    const gutter = 42;
+    const halfW = (CW - gutter) / 2;
+
+    // Vertical center column rule
+    ctx.fillStyle = "rgba(23,20,18,0.28)";
+    ctx.fillRect(M + halfW + gutter / 2, y, 1.5, bodyH);
+
+    // Left Column: 2026 Highlight Quote
+    const leftX = M;
+    ctx.fillStyle = RED;
+    ctx.fillRect(leftX, y + 4, 14, 14);
+    ctx.fillStyle = INK;
+    ctx.font = `900 24px ${SANS}`;
+    ctx.textAlign = "left";
+    ctx.fillText("岁末编者按 · 2026 最难忘", leftX + 24, y + 12);
+
+    ctx.fillStyle = "rgba(191, 44, 35, 0.14)";
+    ctx.font = `900 76px ${SERIF}`;
+    ctx.fillText("“", leftX - 10, y + 58);
+
+    ctx.fillStyle = INK;
+    const quoteFontSz = extra > 200 ? 33 : 29;
+    ctx.font = `700 ${quoteFontSz}px ${SERIF}`;
+    const qLines = wrapCJK(ctx, data.quote, halfW - 14, extra > 200 ? 6 : 5);
+    const qLineH = Math.round(quoteFontSz * 1.62);
+    let qy = y + 72;
+    for (const ln of qLines) {
+      ctx.fillText(ln, leftX + 10, qy);
+      qy += qLineH;
+    }
+
+    // Right Column: 2027 Wish Dispatch Box
+    const rightX = M + halfW + gutter;
+    const boxTop = y;
+    const boxH = Math.min(bodyH, 240 + extra * 0.22);
+    ctx.fillStyle = "#ece4d4";
+    ctx.fillRect(rightX, boxTop, halfW, boxH);
+    ctx.fillStyle = INK;
+    ctx.fillRect(rightX, boxTop, halfW, 4);
+    ctx.strokeStyle = "rgba(23,20,18,0.35)";
+    ctx.lineWidth = 1.2;
+    ctx.strokeRect(rightX, boxTop, halfW, boxH);
+
+    ctx.fillStyle = RED;
+    ctx.font = `800 21px ${SANS}`;
+    ctx.textAlign = "left";
+    ctx.fillText("2027 启程预告 · NEW CHAPTER", rightX + 22, boxTop + 34);
+
+    ctx.fillStyle = INK;
+    const wishFontSz = extra > 200 ? 31 : 27;
+    ctx.font = `800 ${wishFontSz}px ${SERIF}`;
+    const wLines = wrapCJK(ctx, data.wish, halfW - 44, extra > 200 ? 5 : 4);
+    const wLineH = Math.round(wishFontSz * 1.58);
+    let wy = boxTop + 76;
+    for (const ln of wLines) {
+      ctx.fillText(ln, rightX + 22, wy);
+      wy += wLineH;
+    }
+
+    ctx.fillStyle = INK2;
+    ctx.font = `700 18px ${MONO}`;
+    ctx.fillText("→ RELEASE DATE: 2027.01.01", rightX + 22, boxTop + boxH - 26);
+
+    // Authentic Angled Red Ink Stamp (已阅 / 2027启程)
+    ctx.save();
+    const stampX = W - M - 88;
+    const stampY = footerRuleY - 76;
+    ctx.translate(stampX, stampY);
+    ctx.rotate(-0.21);
+    ctx.strokeStyle = "rgba(191, 44, 35, 0.85)";
+    ctx.fillStyle = "rgba(191, 44, 35, 0.85)";
+    ctx.lineWidth = 4.2;
+    ctx.beginPath();
+    ctx.arc(0, 0, 74, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.lineWidth = 1.6;
+    ctx.beginPath();
+    ctx.arc(0, 0, 62, 0, Math.PI * 2);
+    ctx.stroke();
+
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.font = `800 13px ${SANS}`;
+    ctx.fillText("2026 年度存档", 0, -34);
+    ctx.font = `900 35px ${SERIF}`;
+    ctx.fillText("已阅", 0, 1);
+    ctx.fillRect(-34, 22, 68, 1.5);
+    ctx.font = `800 16px ${SANS}`;
+    ctx.fillText("2027 启程", 0, 38);
+    ctx.restore();
+
+    // Footer Colophon
+    ctx.fillStyle = INK;
+    ctx.fillRect(M, footerRuleY, CW, 1.5);
+    ctx.fillStyle = INK2;
+    ctx.font = `700 19px ${SANS}`;
+    ctx.textAlign = "center";
+    ctx.fillText(`本号外由「${data.name}」于 2026 岁末特制  ·  愿 2027 每一页皆值得登上头版`, W / 2, footerRuleY + 34);
+  }
+
+  /* =====================================================================
+   * STYLE 2: 电影胶片 · 岁末片尾 (35mm Cinema End Credits)
+   * ===================================================================== */
+  function renderCinema(ctx, W, H, data, photoImg) {
+    const extra = H - 1440;
+    const BG = "#100f0e";
+    const IVORY = "#f6f0e4";
+    const MUTED = "#9c9182";
+    const GOLD = "#f3ca78";
+    const AMBER = "#d88346";
+
+    // Darkroom backdrop with subtle warm projector falloff
+    const bgGrad = ctx.createRadialGradient(W / 2, H * 0.34, 80, W / 2, H * 0.45, H * 0.78);
+    bgGrad.addColorStop(0, "#211d19");
+    bgGrad.addColorStop(0.6, "#131110");
+    bgGrad.addColorStop(1, "#090808");
+    ctx.fillStyle = bgGrad;
+    ctx.fillRect(0, 0, W, H);
+
+    // Left & Right 35mm Film Sprocket Tracks
+    const railW = 58;
+    ctx.fillStyle = "#0b0a0a";
+    ctx.fillRect(0, 0, railW, H);
+    ctx.fillRect(W - railW, 0, railW, H);
+    ctx.strokeStyle = "rgba(246, 240, 228, 0.12)";
+    ctx.lineWidth = 1.2;
+    ctx.beginPath();
+    ctx.moveTo(railW, 0);
+    ctx.lineTo(railW, H);
+    ctx.moveTo(W - railW, 0);
+    ctx.lineTo(W - railW, H);
+    ctx.stroke();
+
+    for (let sy = 26; sy < H - 20; sy += 62) {
+      // Left sprocket
+      roundRectPath(ctx, 16, sy, 26, 34, 6);
+      ctx.fillStyle = "#1d1b19";
+      ctx.fill();
+      ctx.strokeStyle = "rgba(255, 244, 224, 0.12)";
+      ctx.lineWidth = 1;
+      ctx.stroke();
+      // Right sprocket
+      roundRectPath(ctx, W - 42, sy, 26, 34, 6);
+      ctx.fillStyle = "#1d1b19";
+      ctx.fill();
+      ctx.stroke();
+    }
+
+    // Kodak-style rotated edge marks
+    ctx.save();
+    ctx.fillStyle = "rgba(216, 131, 70, 0.58)";
+    ctx.font = `700 13px ${MONO}`;
+    ctx.textAlign = "center";
+    ctx.translate(railW + 16, H * 0.28);
+    ctx.rotate(-Math.PI / 2);
+    ctx.fillText("KODAK 5219   ·   2026A   ▶   365F", 0, 0);
+    ctx.restore();
+
+    ctx.save();
+    ctx.fillStyle = "rgba(216, 131, 70, 0.58)";
+    ctx.font = `700 13px ${MONO}`;
+    ctx.textAlign = "center";
+    ctx.translate(W - railW - 16, H * 0.72);
+    ctx.rotate(Math.PI / 2);
+    ctx.fillText("SAFETY FILM   ·   2026 → 2027   ▶", 0, 0);
+    ctx.restore();
+
+    const M = 98;
+    const CW = W - M * 2;
+    ctx.textBaseline = "middle";
+
+    // Top Cinema Header
+    let y = 66 + extra * 0.06;
+    ctx.fillStyle = MUTED;
+    ctx.font = `700 18px ${MONO}`;
+    ctx.textAlign = "center";
+    drawSpacedText(ctx, "A 2026 ORIGINAL FEATURE FILM", W / 2, y, 4);
+
+    y += 32;
+    ctx.fillStyle = "rgba(243, 202, 120, 0.26)";
+    ctx.fillRect(M + 140, y, CW - 280, 1);
+    y += 26;
+    ctx.fillStyle = AMBER;
+    ctx.font = `700 18px ${MONO}`;
+    ctx.fillText("SCENE 365 / 365   ·   DEC 31, 2026   ·   35MM ARCHIVE", W / 2, y);
+
+    // Anamorphic Cinema Frame
+    y += 36 + extra * 0.04;
+    const frameH = 516 + extra * 0.42;
+    const barH = 26;
+
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(M, y, CW, frameH);
+    ctx.clip();
+
+    if (photoImg) {
+      drawCoverPhoto(ctx, photoImg, M, y + barH, CW, frameH - barH * 2, 0);
+      // Warm film grade & bottom subtitle shadow
+      const grade = ctx.createLinearGradient(0, y + barH, 0, y + frameH - barH);
+      grade.addColorStop(0, "rgba(18, 14, 10, 0.22)");
+      grade.addColorStop(0.5, "rgba(243, 198, 118, 0.06)");
+      grade.addColorStop(0.72, "rgba(10, 9, 8, 0.45)");
+      grade.addColorStop(1, "rgba(8, 7, 6, 0.9)");
+      ctx.fillStyle = grade;
+      ctx.fillRect(M, y + barH, CW, frameH - barH * 2);
+    } else {
+      // Painterly Dusk Cinema Still (Zero External Assets)
+      const sky = ctx.createLinearGradient(0, y + barH, 0, y + frameH - barH);
+      sky.addColorStop(0, "#0b1420");
+      sky.addColorStop(0.42, "#1c2434");
+      sky.addColorStop(0.74, "#543428");
+      sky.addColorStop(0.92, "#b56738");
+      sky.addColorStop(1, "#2a1914");
+      ctx.fillStyle = sky;
+      ctx.fillRect(M, y + barH, CW, frameH - barH * 2);
+
+      // Soft bokeh orbs
+      const rng = makeRng("cinema-bokeh-" + data.name + data.keyword);
+      for (let i = 0; i < 22; i++) {
+        const bx = M + rng() * CW;
+        const by = y + barH + rng() * (frameH - barH * 2) * 0.82;
+        const br = 12 + rng() * 52;
+        const col = i % 3 === 0 ? "246,204,122" : (i % 3 === 1 ? "226,134,100" : "130,196,214");
+        const g = ctx.createRadialGradient(bx, by, 0, bx, by, br);
+        g.addColorStop(0, `rgba(${col}, 0.24)`);
+        g.addColorStop(1, `rgba(${col}, 0)`);
+        ctx.fillStyle = g;
+        ctx.beginPath();
+        ctx.arc(bx, by, br, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // Subtle anamorphic lens flare streak
+      const flareY = y + frameH * 0.56;
+      const flare = ctx.createLinearGradient(M, flareY, M + CW, flareY);
+      flare.addColorStop(0, "rgba(243,202,120,0)");
+      flare.addColorStop(0.35, "rgba(243,202,120,0.12)");
+      flare.addColorStop(0.5, "rgba(255,244,218,0.42)");
+      flare.addColorStop(0.65, "rgba(243,202,120,0.12)");
+      flare.addColorStop(1, "rgba(243,202,120,0)");
+      ctx.fillStyle = flare;
+      ctx.fillRect(M, flareY - 2, CW, 4);
+
+      // Ghostly horizon silhouette
+      const baseH = y + frameH - barH;
+      ctx.fillStyle = "#120f0e";
+      ctx.beginPath();
+      ctx.moveTo(M, baseH);
+      ctx.lineTo(M, baseH - 72);
+      ctx.quadraticCurveTo(M + CW * 0.22, baseH - 118, M + CW * 0.45, baseH - 80);
+      ctx.quadraticCurveTo(M + CW * 0.72, baseH - 42, M + CW, baseH - 96);
+      ctx.lineTo(M + CW, baseH);
+      ctx.closePath();
+      ctx.fill();
+
+      // Luminous distant 2026 in dusk sky
+      ctx.fillStyle = "rgba(246, 240, 228, 0.20)";
+      ctx.font = `900 ${Math.round(Math.min(180, frameH * 0.34))}px ${COND}`;
+      ctx.textAlign = "center";
+      ctx.fillText("2026", W / 2, y + frameH * 0.42);
+
+      // Subtle dark scrim for crisp subtitle readability
+      const subScrim = ctx.createLinearGradient(0, baseH - 170, 0, baseH);
+      subScrim.addColorStop(0, "rgba(8,7,6,0)");
+      subScrim.addColorStop(1, "rgba(8,7,6,0.88)");
+      ctx.fillStyle = subScrim;
+      ctx.fillRect(M, baseH - 170, CW, 170);
+    }
+
+    // Cinema Letterbox Bars
+    ctx.fillStyle = "#060606";
+    ctx.fillRect(M, y, CW, barH);
+    ctx.fillRect(M, y + frameH - barH, CW, barH);
+
+    // Subtle REC / Timecode inside top-left & top-right of still
+    ctx.fillStyle = "rgba(246, 240, 228, 0.65)";
+    ctx.font = `700 15px ${MONO}`;
+    ctx.textAlign = "left";
+    ctx.fillText("● REC  2026:12:31:23:59", M + 20, y + barH + 24);
+    ctx.textAlign = "right";
+    ctx.fillText("2.39:1 ANAMORPHIC", M + CW - 20, y + barH + 24);
+
+    // Golden Cinema Subtitles (2026 Highlight Quote)
+    ctx.font = `700 30px ${SERIF}`;
+    const subLines = wrapCinemaSubtitle(ctx, data.quote, CW - 92, 3);
+    const subLineH = 44;
+    const subStartY = y + frameH - barH - 42 - (subLines.length - 1) * subLineH;
+    ctx.textAlign = "center";
+    ctx.save();
+    ctx.shadowColor = "rgba(0, 0, 0, 0.95)";
+    ctx.shadowBlur = 10;
+    ctx.shadowOffsetY = 2;
+    ctx.fillStyle = GOLD;
+    for (let i = 0; i < subLines.length; i++) {
+      ctx.fillText(subLines[i], W / 2, subStartY + i * subLineH);
+    }
+    ctx.restore();
+
+    ctx.fillStyle = "rgba(246, 240, 228, 0.66)";
+    ctx.font = `600 14px ${MONO}`;
+    ctx.fillText(`— ARCHIVED IN 2026 · STARRING ${data.name} —`, W / 2, y + frameH - barH - 14);
+
+    ctx.restore();
+
+    // Crisp Frame Border
+    ctx.strokeStyle = "rgba(246, 240, 228, 0.34)";
+    ctx.lineWidth = 1.5;
+    ctx.strokeRect(M, y, CW, frameH);
+
+    // Movie Title Card (2026 Annual Keyword)
+    y += frameH + 58 + extra * 0.08;
+    ctx.fillStyle = AMBER;
+    ctx.font = `700 18px ${MONO}`;
+    ctx.textAlign = "center";
+    drawSpacedText(ctx, "ANNUAL FEATURE TITLE · 年度片名", W / 2, y, 2);
+
+    y += 82 + extra * 0.03;
+    const filmTitle = `《 ${data.keyword} 》`;
+    ctx.fillStyle = IVORY;
+    const ftSz = fitFont(ctx, filmTitle, CW - 20, 114, 62, s => `900 ${s}px ${SERIF}`);
+    ctx.save();
+    ctx.shadowColor = "rgba(243, 202, 120, 0.25)";
+    ctx.shadowBlur = 22;
+    ctx.fillText(filmTitle, W / 2, y);
+    ctx.restore();
+
+    // 3 Film Festival Tags
+    y += Math.max(66, ftSz * 0.64) + 12;
+    const tagJoined = `${data.tags[0]}    ◆    ${data.tags[1]}    ◆    ${data.tags[2]}`;
+    ctx.fillStyle = "#dfd4c2";
+    fitFont(ctx, tagJoined, CW - 24, 27, 19, s => `700 ${s}px ${SANS}`);
+    ctx.fillText(tagJoined, W / 2, y);
+
+    // End Credits Roll
+    y += 46 + extra * 0.05;
+    ctx.fillStyle = "rgba(243, 202, 120, 0.24)";
+    ctx.fillRect(M + 60, y, CW - 120, 1);
+
+    y += 42 + extra * 0.03;
+    ctx.fillStyle = MUTED;
+    ctx.font = `700 16px ${MONO}`;
+    ctx.fillText("DIRECTED  &  STARRING   /   导演 · 领衔主演", W / 2, y);
+
+    y += 40;
+    ctx.fillStyle = IVORY;
+    fitFont(ctx, data.name, CW - 80, 40, 26, s => `900 ${s}px ${SERIF}`);
+    ctx.fillText(data.name, W / 2, y);
+
+    y += 38;
+    ctx.fillStyle = MUTED;
+    ctx.font = `600 17px ${MONO}`;
+    ctx.fillText("RUNTIME: 365 DAYS   ·   2026.01.01 — 2026.12.31", W / 2, y);
+
+    // 2027 Post-Credits Sequel Box
+    y += 42 + extra * 0.06;
+    const sequelH = Math.max(138, H - 96 - y);
+    const boxH = Math.min(sequelH, 178 + extra * 0.14);
+    ctx.fillStyle = "rgba(243, 202, 120, 0.06)";
+    ctx.fillRect(M, y, CW, boxH);
+    ctx.strokeStyle = "rgba(243, 202, 120, 0.42)";
+    ctx.lineWidth = 1.4;
+    ctx.strokeRect(M, y, CW, boxH);
+
+    ctx.fillStyle = GOLD;
+    ctx.font = `800 18px ${MONO}`;
+    ctx.fillText("▶  POST-CREDITS SCENE  ·  2027 续集心愿", W / 2, y + 32);
+
+    ctx.fillStyle = IVORY;
+    ctx.font = `700 28px ${SERIF}`;
+    const wishLines = wrapCJK(ctx, data.wish, CW - 76, 3);
+    const wlh = 42;
+    const wStartY = y + 74 + (boxH - 86 - wishLines.length * wlh) / 2 + 12;
+    for (let i = 0; i < wishLines.length; i++) {
+      ctx.fillText(wishLines[i], W / 2, wStartY + i * wlh);
+    }
+
+    // Cinema Footer
+    ctx.fillStyle = MUTED;
+    ctx.font = `700 18px ${MONO}`;
+    drawSpacedText(ctx, "FIN. · 2026 杀青大吉 · 2027 继续开机", W / 2, H - 52, 2);
+
+    // Authentic 35mm Film Grain Overlay across whole canvas
+    ctx.fillStyle = getGrainPattern(ctx, "film");
+    ctx.fillRect(0, 0, W, H);
+  }
+
+  /* =====================================================================
+   * STYLE 3: 日历撕页 · 岁末一页 (Minimal Chinese Tear-off Calendar)
+   * ===================================================================== */
+  function renderCalendar(ctx, W, H, data, photoImg) {
+    const extra = H - 1440;
+    const MAT = "#ece6da";
+    const SHEET = "#fffdf8";
+    const RED = "#cc2922";
+    const INK = "#1a1715";
+    const STONE = "#6d655c";
+
+    // Outer gallery linen mat
+    ctx.fillStyle = MAT;
+    ctx.fillRect(0, 0, W, H);
+
+    // Sheet Shadow & Body
+    const sx = 54;
+    const sy = 44;
+    const sw = W - sx * 2;
+    const sh = H - sy * 2;
+
+    ctx.save();
+    ctx.shadowColor = "rgba(26, 23, 21, 0.16)";
+    ctx.shadowBlur = 32;
+    ctx.shadowOffsetY = 12;
+    ctx.fillStyle = SHEET;
+    ctx.fillRect(sx, sy, sw, sh);
+    ctx.restore();
+
+    ctx.fillStyle = getGrainPattern(ctx, "cotton");
+    ctx.fillRect(sx, sy, sw, sh);
+
+    // Top Vermilion Spine Bar
+    const spineH = 82;
+    ctx.fillStyle = RED;
+    ctx.fillRect(sx, sy, sw, spineH);
+
+    // Two Punched Binder Eyelets
+    const holeY = sy + spineH / 2;
+    for (const hx of [sx + 215, sx + sw - 215]) {
+      ctx.beginPath();
+      ctx.arc(hx, holeY, 19, 0, Math.PI * 2);
+      ctx.fillStyle = "#e6dcc8";
+      ctx.fill();
+      ctx.beginPath();
+      ctx.arc(hx, holeY, 13, 0, Math.PI * 2);
+      ctx.fillStyle = MAT;
+      ctx.fill();
+    }
+
+    ctx.fillStyle = "#fff8f2";
+    ctx.textBaseline = "middle";
+    ctx.textAlign = "center";
+    ctx.font = `800 24px ${SERIF}`;
+    drawSpacedText(ctx, "2026 · 岁末一页", W / 2, holeY + 1, 5);
+
+    // Realistic Serrated Tear Perforation Line
+    const tearY = sy + spineH + 14;
+    ctx.fillStyle = "#d9d0c1";
+    for (let px = sx + 16; px < sx + sw - 12; px += 18) {
+      ctx.beginPath();
+      ctx.arc(px, tearY, 3, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    const IM = sx + 54;
+    const ICW = sw - 108;
+
+    // Date Metadata Bar (Verified Exact Lunar Date: 2026-12-31 = 丙午年冬月廿三 星期四)
+    let y = tearY + 42 + extra * 0.04;
+    ctx.fillStyle = RED;
+    ctx.font = `900 26px ${SANS}`;
+    ctx.textAlign = "left";
+    ctx.fillText("2026 · 十二月", IM, y);
+
+    ctx.fillStyle = STONE;
+    ctx.font = `700 25px ${SERIF}`;
+    ctx.textAlign = "center";
+    ctx.fillText("丙午年  冬月廿三", W / 2, y);
+
+    ctx.fillStyle = RED;
+    ctx.font = `900 26px ${SANS}`;
+    ctx.textAlign = "right";
+    ctx.fillText("星期四 · 岁末", sx + sw - 54, y);
+
+    y += 28;
+    ctx.fillStyle = RED;
+    ctx.fillRect(IM, y, ICW, 2.5);
+
+    // Giant Calendar Date Band (With Optional Framed Photo)
+    y += 26 + extra * 0.04;
+    const heroH = 304 + extra * 0.16;
+
+    if (photoImg) {
+      // Left: Compact Iconic 12.31 Typography
+      const leftCX = IM + 190;
+      ctx.fillStyle = STONE;
+      ctx.font = `700 24px ${MONO}`;
+      ctx.textAlign = "center";
+      ctx.fillText("2026 / DEC", leftCX, y + 32);
+
+      ctx.fillStyle = RED;
+      ctx.font = `900 218px ${COND}`;
+      ctx.fillText("31", leftCX, y + 166);
+
+      ctx.fillStyle = INK;
+      ctx.font = `700 21px ${SERIF}`;
+      ctx.fillText("岁末最终章 · 明日二〇二七", leftCX, y + heroH - 18);
+
+      // Right: Clean Editorial Photo Window
+      const px = IM + 408;
+      const pw = ICW - 408;
+      const ph = heroH - 14;
+      ctx.strokeStyle = "rgba(26, 23, 21, 0.2)";
+      ctx.lineWidth = 1.5;
+      ctx.strokeRect(px - 6, y + 4, pw + 12, ph + 12);
+      drawCoverPhoto(ctx, photoImg, px, y + 10, pw, ph, 0);
+
+      // Minimal corner index tag on photo
+      ctx.fillStyle = RED;
+      ctx.fillRect(px, y + 10, 124, 30);
+      ctx.fillStyle = SHEET;
+      ctx.font = `700 16px ${SANS}`;
+      ctx.textAlign = "center";
+      ctx.fillText("2026 记忆定格", px + 62, y + 25);
+    } else {
+      // Museum-Poster Giant 2026.12.31 Sculpture
+      ctx.fillStyle = RED;
+      ctx.font = `900 ${Math.round(288 + extra * 0.08)}px ${COND}`;
+      ctx.textAlign = "left";
+      ctx.fillText("31", IM + 14, y + heroH * 0.54);
+
+      // Vertical Crimson Divider
+      const divX = IM + 344;
+      ctx.fillStyle = "rgba(204, 41, 34, 0.28)";
+      ctx.fillRect(divX, y + 24, 1.5, heroH - 48);
+
+      // Editorial Date & Year-End Progress Column
+      const colX = divX + 44;
+      ctx.fillStyle = RED;
+      ctx.font = `800 32px ${MONO}`;
+      ctx.textAlign = "left";
+      ctx.fillText("2026.12.31", colX, y + 54);
+
+      ctx.fillStyle = INK;
+      ctx.font = `900 38px ${SERIF}`;
+      ctx.fillText("岁末最后一页", colX, y + 114);
+
+      ctx.fillStyle = STONE;
+      ctx.font = `600 22px ${SANS}`;
+      ctx.fillText("翻过这一页，便是全新的 2027", colX, y + 164);
+
+      // Year Progress Bar (100%)
+      const barW = ICW - (colX - IM) - 8;
+      const barY = y + 216;
+      ctx.fillStyle = "rgba(204, 41, 34, 0.14)";
+      ctx.fillRect(colX, barY, barW, 10);
+      ctx.fillStyle = RED;
+      ctx.fillRect(colX, barY, barW, 10);
+
+      ctx.fillStyle = RED;
+      ctx.font = `800 18px ${MONO}`;
+      ctx.fillText("YEAR 2026 PROGRESS", colX, barY + 32);
+      ctx.textAlign = "right";
+      ctx.fillText("365 / 365 · 100%", colX + barW, barY + 32);
+    }
+
+    // Thin Rule
+    y += heroH + 22;
+    ctx.fillStyle = "rgba(204, 41, 34, 0.3)";
+    ctx.fillRect(IM, y, ICW, 1.5);
+
+    // Annual Keyword in Traditional Vermilion 米字格 (Calligraphy Squares)
+    y += 38 + extra * 0.08;
+    ctx.fillStyle = STONE;
+    ctx.font = `700 20px ${SANS}`;
+    ctx.textAlign = "center";
+    drawSpacedText(ctx, `${data.name} 的 2026 年度关键词`, W / 2, y, 3);
+
+    y += 32;
+    const kwChars = Array.from(data.keyword.trim() || "破局");
+    const nChars = kwChars.length;
+    const boxSize = nChars <= 2 ? 172 : (nChars === 3 ? 156 : Math.min(138, Math.floor((ICW - 90) / nChars)));
+    const boxGap = nChars <= 3 ? 20 : 12;
+    const totalBoxW = nChars * boxSize + (nChars - 1) * boxGap;
+    const startBX = W / 2 - totalBoxW / 2;
+
+    for (let i = 0; i < nChars; i++) {
+      const bx = startBX + i * (boxSize + boxGap);
+      // Outer vermilion square
+      ctx.strokeStyle = "rgba(204, 41, 34, 0.65)";
+      ctx.lineWidth = 2;
+      ctx.strokeRect(bx, y, boxSize, boxSize);
+
+      // Dashed 米字格 internal cross & diagonals
+      ctx.save();
+      ctx.strokeStyle = "rgba(204, 41, 34, 0.22)";
+      ctx.lineWidth = 1.2;
+      ctx.setLineDash([6, 6]);
+      ctx.beginPath();
+      ctx.moveTo(bx, y + boxSize / 2);
+      ctx.lineTo(bx + boxSize, y + boxSize / 2);
+      ctx.moveTo(bx + boxSize / 2, y);
+      ctx.lineTo(bx + boxSize / 2, y + boxSize);
+      ctx.moveTo(bx, y);
+      ctx.lineTo(bx + boxSize, y + boxSize);
+      ctx.moveTo(bx + boxSize, y);
+      ctx.lineTo(bx, y + boxSize);
+      ctx.stroke();
+      ctx.restore();
+
+      // Calligraphy Character
+      ctx.fillStyle = INK;
+      ctx.font = `900 ${Math.round(boxSize * 0.64)}px ${SERIF}`;
+      ctx.textAlign = "center";
+      ctx.fillText(kwChars[i], bx + boxSize / 2, y + boxSize / 2 + 4);
+    }
+
+    // 3 Annual Keywords Index Row
+    y += boxSize + 36 + extra * 0.04;
+    const col3 = ICW / 3;
+    for (let i = 0; i < 3; i++) {
+      const cx = IM + col3 * i + col3 / 2;
+      const boxW = col3 - 18;
+      ctx.strokeStyle = "rgba(26, 23, 21, 0.22)";
+      ctx.lineWidth = 1.3;
+      ctx.strokeRect(cx - boxW / 2, y - 24, boxW, 48);
+      ctx.fillStyle = RED;
+      ctx.font = `800 17px ${MONO}`;
+      ctx.textAlign = "left";
+      ctx.fillText(`0${i + 1}`, cx - boxW / 2 + 16, y + 1);
+      ctx.fillStyle = INK;
+      fitFont(ctx, data.tags[i], boxW - 64, 24, 17, s => `700 ${s}px ${SANS}`);
+      ctx.textAlign = "center";
+      ctx.fillText(data.tags[i], cx + 14, y + 1);
+    }
+
+    // Almanac "宜 / 忌" Line
+    y += 56 + extra * 0.04;
+    ctx.textAlign = "left";
+    // 宜 badge
+    ctx.fillStyle = RED;
+    ctx.fillRect(IM, y - 16, 32, 32);
+    ctx.fillStyle = SHEET;
+    ctx.font = `900 20px ${SERIF}`;
+    ctx.textAlign = "center";
+    ctx.fillText("宜", IM + 16, y + 1);
+    ctx.fillStyle = INK;
+    ctx.font = `700 22px ${SANS}`;
+    ctx.textAlign = "left";
+    ctx.fillText("翻篇启程 · 奔赴 2027 · 善待自己", IM + 44, y + 1);
+
+    // 忌 badge
+    const jiX = IM + ICW * 0.59;
+    ctx.fillStyle = INK;
+    ctx.fillRect(jiX, y - 16, 32, 32);
+    ctx.fillStyle = SHEET;
+    ctx.font = `900 20px ${SERIF}`;
+    ctx.textAlign = "center";
+    ctx.fillText("忌", jiX + 16, y + 1);
+    ctx.fillStyle = STONE;
+    ctx.font = `700 22px ${SANS}`;
+    ctx.textAlign = "left";
+    ctx.fillText("回头内耗 · 自我怀疑", jiX + 44, y + 1);
+
+    // Quote Section
+    y += 38;
+    ctx.fillStyle = "rgba(26, 23, 21, 0.14)";
+    ctx.fillRect(IM, y, ICW, 1.2);
+
+    y += 34 + extra * 0.06;
+    ctx.fillStyle = RED;
+    ctx.font = `800 20px ${SANS}`;
+    ctx.textAlign = "left";
+    ctx.fillText("岁末手记 · 2026 最难忘的一句话", IM, y);
+
+    ctx.fillStyle = INK;
+    const qSz = extra > 200 ? 32 : 28;
+    ctx.font = `700 ${qSz}px ${SERIF}`;
+    const qLines = wrapCJK(ctx, `“${data.quote}”`, ICW - 8, 3);
+    const qlh = Math.round(qSz * 1.62);
+    for (let i = 0; i < qLines.length; i++) {
+      ctx.fillText(qLines[i], IM, y + 42 + i * qlh);
+    }
+
+    // Bottom 2027 Wish Editorial Frame (Double Vermilion Border — No Left Bar!)
+    const wishBoxH = 166 + extra * 0.16;
+    const wishBoxY = sy + sh - wishBoxH - 72;
+    ctx.fillStyle = "#faf3ee";
+    ctx.fillRect(IM, wishBoxY, ICW, wishBoxH);
+    ctx.strokeStyle = RED;
+    ctx.lineWidth = 1.6;
+    ctx.strokeRect(IM, wishBoxY, ICW, wishBoxH);
+    ctx.strokeStyle = "rgba(204, 41, 34, 0.25)";
+    ctx.lineWidth = 1;
+    ctx.strokeRect(IM + 6, wishBoxY + 6, ICW - 12, wishBoxH - 12);
+
+    ctx.fillStyle = RED;
+    ctx.font = `800 20px ${SANS}`;
+    ctx.textAlign = "left";
+    ctx.fillText("明日待撕 · 2027.01.01 心愿", IM + 26, wishBoxY + 34);
+
+    ctx.fillStyle = INK;
+    const wSz = extra > 200 ? 30 : 27;
+    ctx.font = `800 ${wSz}px ${SERIF}`;
+    const wLines = wrapCJK(ctx, data.wish, ICW - 56, 2);
+    for (let i = 0; i < wLines.length; i++) {
+      ctx.fillText(wLines[i], IM + 26, wishBoxY + 76 + i * Math.round(wSz * 1.55));
+    }
+
+    ctx.fillStyle = STONE;
+    ctx.font = `700 20px ${SERIF}`;
+    ctx.textAlign = "right";
+    ctx.fillText(`—— ${data.name}  留念于 2026 岁末`, IM + ICW - 26, wishBoxY + wishBoxH - 26);
+
+    // Bottom Sheet Colophon
+    ctx.fillStyle = STONE;
+    ctx.font = `600 17px ${MONO}`;
+    ctx.textAlign = "left";
+    ctx.fillText("NO.365 / 365  ·  GOODBYE 2026, HELLO 2027", IM, sy + sh - 34);
+
+    // Subtle Page-Peel Fold Illusion at Bottom-Right revealing red 2027 sheet underneath
+    const foldSize = 72;
+    const fx = sx + sw;
+    const fy = sy + sh;
+    // Exposed red 2027 corner underneath
+    ctx.beginPath();
+    ctx.moveTo(fx - foldSize, fy);
+    ctx.lineTo(fx, fy - foldSize);
+    ctx.lineTo(fx, fy);
+    ctx.closePath();
+    ctx.fillStyle = RED;
+    ctx.fill();
+
+    // Folded paper triangle flap
+    ctx.save();
+    ctx.shadowColor = "rgba(26, 23, 21, 0.22)";
+    ctx.shadowBlur = 10;
+    ctx.shadowOffsetX = -4;
+    ctx.shadowOffsetY = -4;
+    ctx.beginPath();
+    ctx.moveTo(fx - foldSize, fy);
+    ctx.lineTo(fx, fy - foldSize);
+    ctx.lineTo(fx - foldSize, fy - foldSize);
+    ctx.closePath();
+    ctx.fillStyle = "#f2ebe0";
+    ctx.fill();
+    ctx.restore();
+
+    ctx.fillStyle = "#fff8f2";
+    ctx.font = `900 16px ${MONO}`;
+    ctx.textAlign = "right";
+    ctx.fillText("2027", fx - 8, fy - 14);
+  }
+
+  /* =====================================================================
+   * STYLE 4: 霓虹票根 · 2027登机牌 (Flight NY2027 Boarding Pass)
+   * ===================================================================== */
+  function renderBoarding(ctx, W, H, data, photoImg) {
+    const extra = H - 1440;
+    const STUDIO_BG = "#080c17";
+    const TICKET_BG = "#11192d";
+    const CYAN = "#38f2d8";
+    const GOLD = "#fcd34d";
+    const WHITE = "#f8fafc";
+    const SLATE = "#94a3b8";
+
+    // Outer Aviation Studio Backdrop
+    const bg = ctx.createRadialGradient(W * 0.22, H * 0.14, 40, W * 0.5, H * 0.5, H * 0.85);
+    bg.addColorStop(0, "#142240");
+    bg.addColorStop(0.5, "#0b1121");
+    bg.addColorStop(1, STUDIO_BG);
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+
+    // Subtle Architectural Coordinate Grid on Backdrop
+    ctx.strokeStyle = "rgba(56, 242, 216, 0.045)";
+    ctx.lineWidth = 1;
+    for (let gx = 40; gx < W; gx += 48) {
+      ctx.beginPath();
+      ctx.moveTo(gx, 0);
+      ctx.lineTo(gx, H);
+      ctx.stroke();
+    }
+    for (let gy = 40; gy < H; gy += 48) {
+      ctx.beginPath();
+      ctx.moveTo(0, gy);
+      ctx.lineTo(W, gy);
+      ctx.stroke();
+    }
+
+    // Main Ticket Dimensions
+    const tx = 64;
+    const ty = 64 + extra * 0.03;
+    const tw = W - tx * 2;
+    const th = H - ty * 2;
+    const tearY = ty + th - 264 - extra * 0.05;
+    const notchR = 24;
+
+    // Ticket Card Shadow + Body
+    ctx.save();
+    ctx.shadowColor = "rgba(0, 0, 0, 0.55)";
+    ctx.shadowBlur = 44;
+    ctx.shadowOffsetY = 18;
+    roundRectPath(ctx, tx, ty, tw, th, 26);
+    const tGrad = ctx.createLinearGradient(tx, ty, tx + tw, ty + th);
+    tGrad.addColorStop(0, "#16223c");
+    tGrad.addColorStop(0.52, TICKET_BG);
+    tGrad.addColorStop(1, "#0d1424");
+    ctx.fillStyle = tGrad;
+    ctx.fill();
+    ctx.restore();
+
+    // Clipped Top Luminous Neon Gradient Bar
+    ctx.save();
+    roundRectPath(ctx, tx, ty, tw, th, 26);
+    ctx.clip();
+    const topBar = ctx.createLinearGradient(tx, ty, tx + tw, ty);
+    topBar.addColorStop(0, CYAN);
+    topBar.addColorStop(0.5, "#60a5fa");
+    topBar.addColorStop(1, GOLD);
+    ctx.fillStyle = topBar;
+    ctx.fillRect(tx, ty, tw, 8);
+    ctx.restore();
+
+    // Crisp Ticket Border
+    roundRectPath(ctx, tx, ty, tw, th, 26);
+    ctx.strokeStyle = "rgba(56, 242, 216, 0.34)";
+    ctx.lineWidth = 1.6;
+    ctx.stroke();
+
+    const IM = tx + 52;
+    const ICW = tw - 104;
+    ctx.textBaseline = "middle";
+
+    // Airline Header Strip
+    let y = ty + 58;
+    drawAirplane(ctx, IM + 18, y, 30, CYAN);
+    ctx.fillStyle = WHITE;
+    ctx.font = `900 28px ${MONO}`;
+    ctx.textAlign = "left";
+    ctx.fillText("TIME AIRLINES", IM + 46, y + 1);
+    ctx.fillStyle = SLATE;
+    ctx.font = `700 20px ${SANS}`;
+    ctx.fillText("·  2027 启程专列", IM + 294, y + 1);
+
+    // First Class Technical Badge
+    const fcW = 228;
+    const fcH = 38;
+    ctx.strokeStyle = "rgba(252, 211, 77, 0.72)";
+    ctx.lineWidth = 1.4;
+    ctx.strokeRect(IM + ICW - fcW, y - fcH / 2, fcW, fcH);
+    ctx.fillStyle = GOLD;
+    ctx.font = `800 17px ${MONO}`;
+    ctx.textAlign = "center";
+    ctx.fillText("FIRST CLASS · 头等舱", IM + ICW - fcW / 2, y + 1);
+
+    // Hero Flight Route: 2026 ✈ 2027
+    y += 116 + extra * 0.04;
+    ctx.fillStyle = WHITE;
+    ctx.font = `900 124px ${COND}`;
+    ctx.textAlign = "left";
+    ctx.fillText("2026", IM, y);
+
+    ctx.fillStyle = GOLD;
+    ctx.font = `900 124px ${COND}`;
+    ctx.textAlign = "right";
+    ctx.save();
+    ctx.shadowColor = "rgba(252, 211, 77, 0.32)";
+    ctx.shadowBlur = 18;
+    ctx.fillText("2027", IM + ICW, y);
+    ctx.restore();
+
+    // Dotted Flight Path + Glowing Plane in Center
+    const pathL = IM + 266;
+    const pathR = IM + ICW - 266;
+    ctx.save();
+    ctx.strokeStyle = "rgba(56, 242, 216, 0.55)";
+    ctx.lineWidth = 2.5;
+    ctx.setLineDash([7, 8]);
+    ctx.beginPath();
+    ctx.moveTo(pathL, y - 4);
+    ctx.lineTo(pathR, y - 4);
+    ctx.stroke();
+    ctx.restore();
+
+    // Origin & Destination dots
+    ctx.fillStyle = WHITE;
+    ctx.beginPath();
+    ctx.arc(pathL, y - 4, 5, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = GOLD;
+    ctx.beginPath();
+    ctx.arc(pathR, y - 4, 5, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Center airplane badge
+    ctx.fillStyle = TICKET_BG;
+    ctx.beginPath();
+    ctx.arc(W / 2, y - 4, 28, 0, Math.PI * 2);
+    ctx.fill();
+    drawAirplane(ctx, W / 2 + 2, y - 4, 42, CYAN);
+
+    ctx.fillStyle = CYAN;
+    ctx.font = `700 16px ${MONO}`;
+    ctx.textAlign = "center";
+    ctx.fillText("NON-STOP · 365 DAYS", W / 2, y + 40);
+
+    // Airport Subtitles
+    ctx.fillStyle = SLATE;
+    ctx.font = `700 20px ${SANS}`;
+    ctx.textAlign = "left";
+    ctx.fillText("DEP · 2026 回忆航站楼", IM, y + 74);
+    ctx.textAlign = "right";
+    ctx.fillStyle = "#bae6fd";
+    ctx.fillText("ARR · 2027 无限可能港", IM + ICW, y + 74);
+
+    // Structured Telemetry Manifest Grid (2 rows × 3 cols)
+    y += 116 + extra * 0.03;
+    const gridH = 148;
+    ctx.fillStyle = "rgba(148, 163, 184, 0.22)";
+    ctx.fillRect(IM, y, ICW, 1.2);
+    ctx.fillRect(IM, y + gridH / 2, ICW, 1);
+    ctx.fillRect(IM, y + gridH, ICW, 1.2);
+
+    const gCol = ICW / 3;
+    const cells = [
+      { r: 0, c: 0, lbl: "PASSENGER · 旅客", val: data.name, col: WHITE },
+      { r: 0, c: 1, lbl: "FLIGHT · 航班号", val: "NY2027", col: GOLD },
+      { r: 0, c: 2, lbl: "DATE · 登机日", val: "31 DEC 2026", col: WHITE },
+      { r: 1, c: 0, lbl: "GATE · 登机口", val: "GATE 27", col: CYAN },
+      { r: 1, c: 1, lbl: "SEAT · 座位号", val: "27A · 靠窗", col: WHITE },
+      { r: 1, c: 2, lbl: "STATUS · 状态", val: "BOARDING", col: CYAN }
+    ];
+    for (const cell of cells) {
+      const cx = IM + cell.c * gCol + 4;
+      const cy = y + cell.r * (gridH / 2);
+      ctx.textAlign = "left";
+      ctx.fillStyle = SLATE;
+      ctx.font = `700 15px ${MONO}`;
+      ctx.fillText(cell.lbl, cx, cy + 22);
+      ctx.fillStyle = cell.col;
+      fitFont(ctx, cell.val, gCol - 20, 27, 19, s => `900 ${s}px ${SANS}`);
+      ctx.fillText(cell.val, cx, cy + 52);
+    }
+
+    // Annual Keyword & Memory Cabin Section
+    y += gridH + 34 + extra * 0.05;
+    const cabinH = 222 + extra * 0.14;
+
+    if (photoImg) {
+      // Left: Keyword & Tags; Right: Aviation Window Photo
+      const photoW = 310;
+      const leftW = ICW - photoW - 28;
+      ctx.textAlign = "left";
+      ctx.fillStyle = CYAN;
+      ctx.font = `700 16px ${MONO}`;
+      ctx.fillText("2026 CORE KEYWORD · 年度航行代号", IM, y + 16);
+
+      ctx.fillStyle = WHITE;
+      const kwSz = fitFont(ctx, data.keyword, leftW, 92, 50, s => `900 ${s}px ${SANS}`);
+      ctx.save();
+      ctx.shadowColor = "rgba(56, 242, 216, 0.28)";
+      ctx.shadowBlur = 18;
+      ctx.fillText(data.keyword, IM, y + 84);
+      ctx.restore();
+
+      // 3 Monospace Technical Tags
+      let txCursor = IM;
+      const tagY = y + Math.max(154, 84 + kwSz * 0.66);
+      ctx.font = `700 20px ${SANS}`;
+      for (let i = 0; i < 3; i++) {
+        const t = `# ${data.tags[i]}`;
+        const twTag = ctx.measureText(t).width + 20;
+        if (txCursor + twTag > IM + leftW + 10 && i === 2) break;
+        ctx.strokeStyle = "rgba(56, 242, 216, 0.38)";
+        ctx.lineWidth = 1.2;
+        ctx.strokeRect(txCursor, tagY - 18, twTag, 36);
+        ctx.fillStyle = "#ccfbf1";
+        ctx.fillText(t, txCursor + 10, tagY + 1);
+        txCursor += twTag + 10;
+      }
+
+      // Right Framed Photo Window
+      const px = IM + ICW - photoW;
+      const ph = cabinH - 8;
+      drawCoverPhoto(ctx, photoImg, px, y + 4, photoW, ph, 12);
+      roundRectPath(ctx, px, y + 4, photoW, ph, 12);
+      ctx.strokeStyle = "rgba(56, 242, 216, 0.55)";
+      ctx.lineWidth = 1.6;
+      ctx.stroke();
+
+      ctx.fillStyle = "rgba(8, 12, 23, 0.72)";
+      ctx.fillRect(px + 10, y + ph - 30, 146, 24);
+      ctx.fillStyle = CYAN;
+      ctx.font = `700 13px ${MONO}`;
+      ctx.fillText("MEM_2026.RAW", px + 18, y + ph - 18);
+    } else {
+      // Sleek Vector Radar/Meridian Globe Accent on Right + Bold Keyword Left
+      ctx.save();
+      const gx = IM + ICW - 118;
+      const gy = y + cabinH * 0.48;
+      ctx.strokeStyle = "rgba(56, 242, 216, 0.16)";
+      ctx.lineWidth = 1.4;
+      for (const rr of [46, 78, 108]) {
+        ctx.beginPath();
+        ctx.arc(gx, gy, rr, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+      ctx.beginPath();
+      ctx.moveTo(gx - 120, gy);
+      ctx.lineTo(gx + 120, gy);
+      ctx.moveTo(gx, gy - 120);
+      ctx.lineTo(gx, gy + 120);
+      ctx.stroke();
+      // Glowing 2027 radar blip
+      ctx.fillStyle = GOLD;
+      ctx.beginPath();
+      ctx.arc(gx + 54, gy - 44, 6, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = "rgba(252, 211, 77, 0.25)";
+      ctx.beginPath();
+      ctx.arc(gx + 54, gy - 44, 16, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = GOLD;
+      ctx.font = `700 13px ${MONO}`;
+      ctx.textAlign = "center";
+      ctx.fillText("N20.27° E", gx + 54, gy - 64);
+      ctx.restore();
+
+      ctx.textAlign = "left";
+      ctx.fillStyle = CYAN;
+      ctx.font = `700 17px ${MONO}`;
+      ctx.fillText("2026 CORE KEYWORD · 年度航行代号", IM, y + 16);
+
+      ctx.fillStyle = WHITE;
+      fitFont(ctx, data.keyword, ICW - 260, 104, 54, s => `900 ${s}px ${SANS}`);
+      ctx.save();
+      ctx.shadowColor = "rgba(56, 242, 216, 0.30)";
+      ctx.shadowBlur = 22;
+      ctx.fillText(data.keyword, IM, y + 92);
+      ctx.restore();
+
+      // 3 Technical Bracket Tags
+      let txCursor = IM;
+      const tagY = y + 178;
+      ctx.font = `700 22px ${SANS}`;
+      for (let i = 0; i < 3; i++) {
+        const t = `[ ${data.tags[i]} ]`;
+        const twTag = ctx.measureText(t).width + 20;
+        ctx.fillStyle = "rgba(56, 242, 216, 0.10)";
+        ctx.fillRect(txCursor, tagY - 20, twTag, 40);
+        ctx.strokeStyle = "rgba(56, 242, 216, 0.38)";
+        ctx.lineWidth = 1.2;
+        ctx.strokeRect(txCursor, tagY - 20, twTag, 40);
+        ctx.fillStyle = "#ccfbf1";
+        ctx.fillText(t, txCursor + 10, tagY + 1);
+        txCursor += twTag + 12;
+      }
+    }
+
+    // Flight Log (2026 Quote) & Destination (2027 Wish)
+    y += cabinH + 34 + extra * 0.14;
+    ctx.textAlign = "left";
+    ctx.fillStyle = SLATE;
+    ctx.font = `700 16px ${MONO}`;
+    ctx.fillText("FLIGHT LOG · 2026 航行记忆", IM, y);
+
+    ctx.fillStyle = "#e2e8f0";
+    const qSz = extra > 200 ? 31 : 27;
+    ctx.font = `600 ${qSz}px ${SANS}`;
+    const qLines = wrapCJK(ctx, data.quote, ICW, 3);
+    const qlh = Math.round(qSz * 1.58);
+    for (let i = 0; i < qLines.length; i++) {
+      ctx.fillText(qLines[i], IM, y + 38 + i * qlh);
+    }
+
+    // Extra subtle flight telemetry strip in 9:16 tall mode to balance breathing room
+    if (extra > 200) {
+      const midStripY = y + 38 + qLines.length * qlh + 56;
+      ctx.fillStyle = "rgba(56, 242, 216, 0.16)";
+      ctx.fillRect(IM, midStripY, ICW, 1);
+      ctx.fillStyle = SLATE;
+      ctx.font = `700 16px ${MONO}`;
+      ctx.textAlign = "left";
+      ctx.fillText("ALTITUDE: 20,270 FT", IM, midStripY + 30);
+      ctx.textAlign = "center";
+      ctx.fillStyle = CYAN;
+      ctx.fillText("● ALL SYSTEMS READY FOR 2027", W / 2, midStripY + 30);
+      ctx.textAlign = "right";
+      ctx.fillStyle = SLATE;
+      ctx.fillText("SPEED: FULL AHEAD", IM + ICW, midStripY + 30);
+      ctx.fillStyle = "rgba(56, 242, 216, 0.16)";
+      ctx.fillRect(IM, midStripY + 58, ICW, 1);
+      ctx.textAlign = "left";
+    }
+
+    // 2027 Destination Callout Box
+    const destH = 124 + extra * 0.12;
+    const destY = tearY - destH - 34;
+    ctx.fillStyle = "rgba(252, 211, 77, 0.07)";
+    ctx.fillRect(IM, destY, ICW, destH);
+    ctx.strokeStyle = "rgba(252, 211, 77, 0.45)";
+    ctx.lineWidth = 1.4;
+    ctx.strokeRect(IM, destY, ICW, destH);
+
+    ctx.fillStyle = GOLD;
+    ctx.font = `800 16px ${MONO}`;
+    ctx.fillText("▶  DESTINATION 2027 · 下一站心愿", IM + 22, destY + 28);
+
+    ctx.fillStyle = "#fef3c7";
+    const wSz = extra > 200 ? 29 : 26;
+    ctx.font = `700 ${wSz}px ${SANS}`;
+    const wLines = wrapCJK(ctx, data.wish, ICW - 44, 2);
+    for (let i = 0; i < wLines.length; i++) {
+      ctx.fillText(wLines[i], IM + 22, destY + 66 + i * Math.round(wSz * 1.48));
+    }
+
+    // Perforated Tear Line + Authentic Semicircular Ticket Punch Cutouts
+    ctx.save();
+    ctx.strokeStyle = "rgba(148, 163, 184, 0.42)";
+    ctx.lineWidth = 2;
+    ctx.setLineDash([12, 10]);
+    ctx.beginPath();
+    ctx.moveTo(tx + notchR + 8, tearY);
+    ctx.lineTo(tx + tw - notchR - 8, tearY);
+    ctx.stroke();
+    ctx.restore();
+
+    for (const cx of [tx, tx + tw]) {
+      ctx.beginPath();
+      ctx.arc(cx, tearY, notchR, 0, Math.PI * 2);
+      ctx.fillStyle = STUDIO_BG;
+      ctx.fill();
+      ctx.beginPath();
+      if (cx === tx) {
+        ctx.arc(cx, tearY, notchR, -Math.PI / 2, Math.PI / 2);
+      } else {
+        ctx.arc(cx, tearY, notchR, Math.PI / 2, -Math.PI / 2);
+      }
+      ctx.strokeStyle = "rgba(56, 242, 216, 0.34)";
+      ctx.lineWidth = 1.6;
+      ctx.stroke();
+    }
+
+    // Bottom Stub: Vector Barcode Drawn Cleanly on Canvas + Clearance Stamp
+    const stubTop = tearY + 34;
+    const bcW = 540;
+    const bcH = 112;
+    const bcX = IM;
+    const bcY = stubTop + 12;
+
+    // White backing bar container or direct crisp luminous bars on dark ticket
+    const rng = makeRng(`NY2027|${data.name}|${data.keyword}|${data.tags.join(",")}`);
+    let bx = bcX;
+    // Quiet guard bars
+    const drawBar = (w) => {
+      if (bx + w <= bcX + bcW) {
+        ctx.fillStyle = WHITE;
+        ctx.fillRect(bx, bcY, w, bcH);
+      }
+      bx += w;
+    };
+    drawBar(5); bx += 4; drawBar(5); bx += 7;
+    while (bx < bcX + bcW - 22) {
+      const bw = [2.5, 4, 6.5, 9][Math.floor(rng() * 4)];
+      const gap = [3, 4.5, 6.5][Math.floor(rng() * 3)];
+      drawBar(bw);
+      bx += gap;
+    }
+    drawBar(5); bx += 4; drawBar(5);
+
+    const codeHex = hashStr32(data.name + data.keyword).toString(16).toUpperCase().padStart(8, "0");
+    ctx.fillStyle = SLATE;
+    ctx.font = `700 18px ${MONO}`;
+    ctx.textAlign = "left";
+    ctx.fillText(`NY2027  20261231  ${codeHex}  VIP-27A`, bcX, bcY + bcH + 30);
+
+    // Right Clearance Stamp in Stub
+    const stX = bcX + bcW + 34;
+    const stW = IM + ICW - stX;
+    ctx.strokeStyle = "rgba(56, 242, 216, 0.58)";
+    ctx.lineWidth = 1.6;
+    ctx.strokeRect(stX, bcY, stW, bcH);
+
+    ctx.fillStyle = CYAN;
+    ctx.font = `800 16px ${MONO}`;
+    ctx.textAlign = "center";
+    ctx.fillText("CLEARED FOR", stX + stW / 2, bcY + 28);
+    ctx.fillStyle = GOLD;
+    ctx.font = `900 38px ${COND}`;
+    ctx.fillText("TAKEOFF 2027", stX + stW / 2, bcY + 66);
+    ctx.fillStyle = SLATE;
+    ctx.font = `700 15px ${SANS}`;
+    ctx.fillText(`祝 ${data.name} 顺风起飞`, stX + stW / 2, bcY + 96);
+
+    ctx.fillStyle = "rgba(56, 242, 216, 0.72)";
+    ctx.font = `700 16px ${MONO}`;
+    ctx.fillText("BOARDING NOW ✈", stX + stW / 2, bcY + bcH + 30);
+  }
+
+  /* ========= App State & Wiring ========= */
+  const canvas = document.getElementById("posterCanvas");
+  const ctx = canvas.getContext("2d");
+  if (!ctx) {
+    alert("当前浏览器不支持 HTML5 Canvas 2D，请使用微信内置浏览器或现代浏览器打开。");
+    return;
+  }
+
+  const decoded = decodeState(location.hash);
+  let state = decoded.state || {
+    style: "newspaper",
+    ratio: "3:4",
+    name: PRESETS[0].name,
+    keyword: PRESETS[0].keyword,
+    tags: [...PRESETS[0].tags],
+    quote: PRESETS[0].quote,
+    wish: PRESETS[0].wish
+  };
+  let presetIndex = 0;
+  let userPhotoImg = null;
+  let lastExportDataUrl = "";
+
+  const els = {
+    inName: document.getElementById("inName"),
+    inKeyword: document.getElementById("inKeyword"),
+    inTag1: document.getElementById("inTag1"),
+    inTag2: document.getElementById("inTag2"),
+    inTag3: document.getElementById("inTag3"),
+    inQuote: document.getElementById("inQuote"),
+    inWish: document.getElementById("inWish"),
+    inPhoto: document.getElementById("inPhoto"),
+    photoThumb: document.getElementById("photoThumb"),
+    photoStatus: document.getElementById("photoStatus"),
+    clearPhotoBtn: document.getElementById("clearPhotoBtn"),
+    cntName: document.getElementById("cntName"),
+    cntKeyword: document.getElementById("cntKeyword"),
+    cntQuote: document.getElementById("cntQuote"),
+    cntWish: document.getElementById("cntWish"),
+    stageStyleLabel: document.getElementById("stageStyleLabel"),
+    stageSizeLabel: document.getElementById("stageSizeLabel"),
+    exportImg: document.getElementById("exportImg"),
+    exportModalSub: document.getElementById("exportModalSub"),
+    toast: document.getElementById("toast")
+  };
+
+  let toastTimer = null;
+  function showToast(msg) {
+    els.toast.textContent = msg;
+    els.toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => els.toast.classList.remove("show"), 2300);
+  }
+
+  async function copyText(text, okMsg) {
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+        showToast(okMsg);
+        return true;
+      }
+    } catch {}
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch {}
+    document.body.removeChild(ta);
+    showToast(ok ? okMsg : "请长按文字手动复制");
+    return ok;
+  }
+
+  function syncInputsFromState() {
+    els.inName.value = state.name;
+    els.inKeyword.value = state.keyword;
+    els.inTag1.value = state.tags[0];
+    els.inTag2.value = state.tags[1];
+    els.inTag3.value = state.tags[2];
+    els.inQuote.value = state.quote;
+    els.inWish.value = state.wish;
+    updateCounters();
+    syncButtons();
+  }
+
+  function updateCounters() {
+    els.cntName.textContent = `${Array.from(els.inName.value).length}/12`;
+    els.cntKeyword.textContent = `${Array.from(els.inKeyword.value).length}/6`;
+    els.cntQuote.textContent = `${Array.from(els.inQuote.value).length}/72`;
+    els.cntWish.textContent = `${Array.from(els.inWish.value).length}/56`;
+  }
+
+  function syncButtons() {
+    document.querySelectorAll(".style-card").forEach(btn => {
+      btn.classList.toggle("active", btn.dataset.style === state.style);
+    });
+    document.querySelectorAll(".ratio-btn").forEach(btn => {
+      btn.classList.toggle("active", btn.dataset.ratio === state.ratio);
+    });
+    const isTall = state.ratio === "9:16";
+    canvas.classList.toggle("is-tall", isTall);
+    els.stageStyleLabel.textContent = STYLE_META[state.style].name;
+    els.stageSizeLabel.textContent = isTall ? "1080 × 1920 px · 9:16" : "1080 × 1440 px · 3:4";
+  }
+
+  function getRenderData() {
+    const p0 = PRESETS[0];
+    return {
+      name: (state.name || "").trim() || p0.name,
+      keyword: (state.keyword || "").trim() || p0.keyword,
+      tags: [
+        (state.tags[0] || "").trim() || p0.tags[0],
+        (state.tags[1] || "").trim() || p0.tags[1],
+        (state.tags[2] || "").trim() || p0.tags[2]
+      ],
+      quote: (state.quote || "").trim() || p0.quote,
+      wish: (state.wish || "").trim() || p0.wish
+    };
+  }
+
+  function renderPoster() {
+    const W = 1080;
+    const H = state.ratio === "9:16" ? 1920 : 1440;
+    if (canvas.width !== W || canvas.height !== H) {
+      canvas.width = W;
+      canvas.height = H;
+    }
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, W, H);
+    const data = getRenderData();
+
+    if (state.style === "newspaper") {
+      renderNewspaper(ctx, W, H, data, userPhotoImg);
+    } else if (state.style === "cinema") {
+      renderCinema(ctx, W, H, data, userPhotoImg);
+    } else if (state.style === "calendar") {
+      renderCalendar(ctx, W, H, data, userPhotoImg);
+    } else {
+      renderBoarding(ctx, W, H, data, userPhotoImg);
+    }
+  }
+
+  let rafPending = false;
+  function scheduleRender() {
+    if (rafPending) return;
+    rafPending = true;
+    requestAnimationFrame(() => {
+      rafPending = false;
+      renderPoster();
+    });
+  }
+
+  /* ========= Modal Helpers ========= */
+  function openModal(id) { document.getElementById(id).classList.add("open"); }
+  function closeModal(id) { document.getElementById(id).classList.remove("open"); }
+
+  document.querySelectorAll("[data-close]").forEach(btn => {
+    btn.addEventListener("click", () => closeModal(btn.dataset.close));
+  });
+  document.querySelectorAll(".modal-backdrop").forEach(bd => {
+    bd.addEventListener("click", e => { if (e.target === bd) bd.classList.remove("open"); });
+  });
+
+  function openExportModal() {
+    renderPoster();
+    lastExportDataUrl = canvas.toDataURL("image/png");
+    els.exportImg.src = lastExportDataUrl;
+    const H = state.ratio === "9:16" ? 1920 : 1440;
+    els.exportModalSub.textContent = `1080 × ${H} px 无损 PNG · ${STYLE_META[state.style].name}`;
+    openModal("exportModal");
+  }
+
+  function buildShareUrl() {
+    const token = encodeState(state);
+    const base = location.href.split("#")[0];
+    try { history.replaceState(null, "", `#s=${token}`); } catch {}
+    return `${base}#s=${token}`;
+  }
+
+  /* ========= Event Listeners ========= */
+  document.querySelectorAll(".style-card").forEach(btn => {
+    btn.addEventListener("click", () => {
+      state.style = btn.dataset.style;
+      syncButtons();
+      renderPoster();
+    });
+  });
+
+  document.querySelectorAll(".ratio-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      state.ratio = btn.dataset.ratio;
+      syncButtons();
+      renderPoster();
+    });
+  });
+
+  const bindInput = (el, setter) => {
+    el.addEventListener("input", () => {
+      setter(el.value);
+      updateCounters();
+      scheduleRender();
+    });
+  };
+  bindInput(els.inName, v => { state.name = v; });
+  bindInput(els.inKeyword, v => { state.keyword = v; });
+  bindInput(els.inTag1, v => { state.tags[0] = v; });
+  bindInput(els.inTag2, v => { state.tags[1] = v; });
+  bindInput(els.inTag3, v => { state.tags[2] = v; });
+  bindInput(els.inQuote, v => { state.quote = v; });
+  bindInput(els.inWish, v => { state.wish = v; });
+
+  document.querySelectorAll(".kw-chip").forEach(chip => {
+    chip.addEventListener("click", () => {
+      state.keyword = chip.dataset.kw;
+      els.inKeyword.value = state.keyword;
+      updateCounters();
+      renderPoster();
+    });
+  });
+
+  function applyNextPreset() {
+    presetIndex = (presetIndex + 1) % PRESETS.length;
+    const p = PRESETS[presetIndex];
+    state.name = p.name;
+    state.keyword = p.keyword;
+    state.tags = [...p.tags];
+    state.quote = p.quote;
+    state.wish = p.wish;
+    syncInputsFromState();
+    renderPoster();
+    showToast(`🎲 已切换灵感：「${p.keyword}」`);
+  }
+
+  document.getElementById("randomBtn").addEventListener("click", applyNextPreset);
+  document.getElementById("topRandomBtn").addEventListener("click", applyNextPreset);
+
+  // Local Photo Upload (100% Client-Side Canvas Draw)
+  document.getElementById("pickPhotoBtn").addEventListener("click", () => els.inPhoto.click());
+  els.inPhoto.addEventListener("change", () => {
+    const file = els.inPhoto.files && els.inPhoto.files[0];
+    if (!file) return;
+    if (!file.type.startsWith("image/")) {
+      showToast("请选择 JPG / PNG / WebP 图片文件");
+      return;
+    }
+    const reader = new FileReader();
+    reader.onerror = () => showToast("图片读取失败，请重试");
+    reader.onload = () => {
+      const img = new Image();
+      img.onerror = () => showToast("图片格式解析失败，请换一张照片");
+      img.onload = () => {
+        userPhotoImg = img;
+        els.photoThumb.innerHTML = "";
+        const preview = document.createElement("img");
+        preview.src = reader.result;
+        preview.alt = "已选记忆照片预览";
+        els.photoThumb.appendChild(preview);
+        els.photoStatus.textContent = `已载入：${file.name.slice(0, 22)}（纯本地渲染）`;
+        els.clearPhotoBtn.classList.add("show");
+        renderPoster();
+        showToast("✅ 照片已融入当前海报，可切换 4 套风格查看");
+      };
+      img.src = reader.result;
+    };
+    reader.readAsDataURL(file);
+  });
+
+  els.clearPhotoBtn.addEventListener("click", () => {
+    userPhotoImg = null;
+    els.inPhoto.value = "";
+    els.photoThumb.textContent = "🖼️";
+    els.photoStatus.textContent = "未选照片（默认呈现精美原创版画/插画）";
+    els.clearPhotoBtn.classList.remove("show");
+    renderPoster();
+    showToast("已恢复默认原创版画");
+  });
+
+  // Export & Share
+  document.getElementById("exportBtn").addEventListener("click", openExportModal);
+  canvas.addEventListener("click", openExportModal);
+
+  document.getElementById("downloadPngBtn").addEventListener("click", () => {
+    if (!lastExportDataUrl) {
+      renderPoster();
+      lastExportDataUrl = canvas.toDataURL("image/png");
+    }
+    const a = document.createElement("a");
+    const safeName = (getRenderData().keyword || "2026").replace(/[^\w\u4e00-\u9fa5-]/g, "");
+    a.download = `${STYLE_META[state.style].file}-${safeName}.png`;
+    a.href = lastExportDataUrl;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    showToast("⬇️ 高清 PNG 已开始下载");
+  });
+
+  document.getElementById("shareLinkBtn").addEventListener("click", () => {
+    copyText(buildShareUrl(), "✅ 模板链接已复制！发给朋友一起生成");
+  });
+  document.getElementById("modalCopyLinkBtn").addEventListener("click", () => {
+    copyText(buildShareUrl(), "✅ 模板链接已复制！发给朋友一起生成");
+  });
+
+  // Tip & Service Triggers
+  const openTip = () => openModal("tipModal");
+  document.getElementById("topTipBtn").addEventListener("click", openTip);
+  document.getElementById("footerTipBtn").addEventListener("click", openTip);
+  document.getElementById("exportToTipBtn").addEventListener("click", () => {
+    closeModal("exportModal");
+    openTip();
+  });
+
+  const copyReportTitle = () => copyText(XIANYU_REPORT_TITLE, "✅ 已复制闲鱼商品名，打开闲鱼搜索即可");
+  document.getElementById("copyReportTitleBtn").addEventListener("click", copyReportTitle);
+  document.getElementById("tipCopyReportBtn").addEventListener("click", copyReportTitle);
+
+  // Initial Paint
+  syncInputsFromState();
+  renderPoster();
+  if (decoded.invalid) {
+    showToast("模板链接格式无效，已加载默认示例");
+  }
+})();
+</script>
+</body>
+</html>
